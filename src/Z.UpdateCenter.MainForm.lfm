@@ -9,6 +9,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
   Constraints.MinWidth = 1220
   DoubleBuffered = True
   Font.Height = -13
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   ParentFont = False
   Position = poScreenCenter
@@ -40,6 +41,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
       BevelOuter = bvNone
       Caption = 'ZU'
       Font.Height = -17
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -52,6 +54,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
       Height = 30
       Caption = 'Z-UpdateCenter'
       Font.Height = -24
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +67,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
       Height = 20
       Caption = 'Z 系工具体系统一更新中心 · 版本检查 · 下载校验 · 安全回滚'
       Font.Height = -13
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -131,6 +135,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 17
         Caption = '已安装工具'
         Font.Height = -12
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -142,6 +147,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 26
         Caption = '0'
         Font.Height = -20
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -162,6 +168,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 17
         Caption = '可用更新'
         Font.Height = -12
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -173,6 +180,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 26
         Caption = '0'
         Font.Height = -20
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -193,6 +201,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 17
         Caption = '更新策略'
         Font.Height = -12
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -204,6 +213,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 20
         Caption = '启动时检查'
         Font.Height = -15
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -224,6 +234,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 17
         Caption = '上次检查'
         Font.Height = -12
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -235,6 +246,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 20
         Caption = '尚未检查'
         Font.Height = -15
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -276,6 +288,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
       AutoSize = False
       Caption = '就绪'
       Font.Height = -13
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -290,6 +303,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
       AutoSize = False
       Caption = 'Z-UpdateCenter 1.0.0'
       Font.Height = -12
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -318,6 +332,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 24
         Caption = '工具清单'
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -330,6 +345,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 17
         Caption = '选择一行查看发布说明与维护记录；状态列显示已是最新、发现更新或未安装。'
         Font.Height = -12
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -367,6 +383,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 28
         Caption = '请选择工具'
         Font.Height = -18
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -379,6 +396,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 20
         Caption = '—'
         Font.Height = -13
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -391,6 +409,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 18
         Caption = '状态与包信息'
         Font.Height = -12
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -402,6 +421,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 18
         Caption = '工具简介'
         Font.Height = -13
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -426,6 +446,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 18
         Caption = '最新版本说明'
         Font.Height = -13
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -450,6 +471,7 @@ object UpdateCenterMainForm: TUpdateCenterMainForm
         Height = 18
         Caption = '维护记录'
         Font.Height = -13
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
