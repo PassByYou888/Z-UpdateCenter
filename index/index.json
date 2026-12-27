@@ -126,10 +126,29 @@
     {
       "id": "z-iconstudio",
       "name": "Z-IconStudio",
-      "summary": "图标·图像·视频工作台：目录/文件直达浏览、PNG/JPG/BMP/GIF/TGA/TIFF 编辑、多尺寸 ICO 编译与图层提取、视频资源浏览与 PaintFE 精修 / Shotcut 剪辑 / MediaStudio 播放联动，19 命令 CLI 与 19 工具 MCP。",
+      "summary": "图标编辑器 · 图标/图像/视频工作台：zSD Studio 本地 AI 生图（纯黑底→透明）、黑底转透明、目录直达浏览、常用图像编辑、多尺寸 ICO 编译与图层提取，PaintFE 精修 / Shotcut 剪辑 / MediaStudio 播放联动，22 命令 CLI 与 22 工具 MCP。",
       "homepage": "https://github.com/PassByYou888/Z-IconStudio",
       "channel": "stable",
       "releases": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-28",
+          "notes": "Z-IconStudio v2.2.0 图标编辑器 · 图标/图像/视频工作台：接入 zSD Studio（SD.Cpp Studio / stable-diffusion.cpp）本地 AI 生图。\n\n• 提示词强制单体居中、纯黑底 #000000、无文字/阴影/外发光/边框；默认模型 z-image-turbo、512×512、8 步、CFG 1.0\n• 生成后自动色键转透明（默认 edge 边缘连通保护内部暗色，容差 16、柔边 48、去黑边）；支持 256/128/64 定尺与保留黑底母版\n• 主界面新增「✨ AI 生成图标」模态对话框与「◧ 黑底转透明」按钮（两列 6 行 12 按钮）\n• 支持自动拉起 zSDStudio.exe --api-only 与模型目录探测；Windows 脱离启动不阻塞调用方管道\n• CLI 22 命令（新增 sd-status / sd-generate-icon / chroma-key）与 MCP 22 工具（新增 3 个对应工具）\n• 冒烟 57/57 PASS；真实 GPU（CUDA）端到端生图与 GUI 自动化验证通过；附 14 张单窗口截图与测试夹具",
+          "maintenance": "维护人：Z 系工具组",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-IconStudio-2.2.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.2.0/Z-IconStudio-2.2.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.2.0/Z-IconStudio-2.2.0-win64.zip"
+              ],
+              "sha256": "2afb930cd9196da69ff9bcb861725d5f5c60fac3ee8df73f204fbacaeb7e6add",
+              "size": 5190158
+            }
+          ]
+        },
         {
           "version": "2.1.0",
           "date": "2026-12-28",
