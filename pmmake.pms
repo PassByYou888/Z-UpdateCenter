@@ -1,0 +1,67 @@
+# Z-UpdateCenter project definition for PascalMake (pmmake).
+# All paths are relative to this script; no drive letters or machine paths.
+# Build: pmmake --dry-run | pmmake --build | pmmake --build --mode=Release
+
+defaults begin
+  optimize    = 2;
+  debuginfo   = on;
+  modes       = Release;
+  defaultmode = Release;
+  unitpath    = 'src';
+  output      = 'bin';
+  intdir      = 'Temp\dcu\ZUpdateCenter';
+  emitpaths   = off;
+end
+
+project ZUpdateCenterCli begin
+  kind     = console;
+  apptype  = console;
+  requires = 'FCL';
+  source   = 'app\zupdate-cli.lpr';
+  intdir   = 'Temp\dcu\ZUpdateCenterCli';
+  unit     = 'src\Z.UpdateCenter.Types.pas',
+             'src\Z.UpdateCenter.Version.pas',
+             'src\Z.UpdateCenter.SHA256.pas',
+             'src\Z.UpdateCenter.JsonUtil.pas',
+             'src\Z.UpdateCenter.Storage.pas',
+             'src\Z.UpdateCenter.Net.pas',
+             'src\Z.UpdateCenter.Package.pas',
+             'src\Z.UpdateCenter.Engine.pas';
+end
+
+project ZUpdateCenterMcp begin
+  kind     = console;
+  apptype  = console;
+  requires = 'FCL';
+  source   = 'app\zupdate-mcp.lpr';
+  intdir   = 'Temp\dcu\ZUpdateCenterMcp';
+  unit     = 'src\Z.UpdateCenter.Types.pas',
+             'src\Z.UpdateCenter.Version.pas',
+             'src\Z.UpdateCenter.SHA256.pas',
+             'src\Z.UpdateCenter.JsonUtil.pas',
+             'src\Z.UpdateCenter.Storage.pas',
+             'src\Z.UpdateCenter.Net.pas',
+             'src\Z.UpdateCenter.Package.pas',
+             'src\Z.UpdateCenter.Engine.pas',
+             'src\Z.UpdateCenter.Mcp.pas';
+end
+
+project ZUpdateCenterUI begin
+  kind     = lcl;
+  apptype  = gui;
+  requires = 'LCL', 'LazUtils', 'FCL';
+  source   = 'app\zupdatecenter.lpr';
+  intdir   = 'Temp\dcu\ZUpdateCenterUI';
+  unit     = 'src\Z.UpdateCenter.Types.pas',
+             'src\Z.UpdateCenter.Version.pas',
+             'src\Z.UpdateCenter.SHA256.pas',
+             'src\Z.UpdateCenter.JsonUtil.pas',
+             'src\Z.UpdateCenter.Storage.pas',
+             'src\Z.UpdateCenter.Net.pas',
+             'src\Z.UpdateCenter.Package.pas',
+             'src\Z.UpdateCenter.Engine.pas',
+             'src\Z.UpdateCenter.Theme.pas',
+             'src\Z.UpdateCenter.AppOptions.pas',
+             'src\Z.UpdateCenter.SettingsForm.pas',
+             'src\Z.UpdateCenter.MainForm.pas';
+end

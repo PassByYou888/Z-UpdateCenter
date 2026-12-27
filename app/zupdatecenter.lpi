@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+    <ProjectOptions>
+        <Version Value="12"/>
+        <PathDelim Value="\"/>
+        <General>
+            <SessionStorage Value="InProjectDir"/>
+            <Title Value="ZUpdateCenterUI"/>
+            <Scaled Value="True"/>
+            <ResourceType Value="res"/>
+            <Icon Value="0"/>
+        </General>
+        <BuildModes Count="1">
+            <Item1 Name="Release" Default="True">
+                <CompilerOptions>
+                    <Version Value="11"/>
+                    <PathDelim Value="\"/>
+                    <Target>
+                        <Filename Value="..\bin\zupdatecenter"/>
+                    </Target>
+                    <SearchPaths>
+                        <IncludeFiles Value="$(ProjOutDir)"/>
+                        <OtherUnitFiles Value="..\src"/>
+                        <UnitOutputDirectory Value="Temp\dcu\ZUpdateCenterUI"/>
+                    </SearchPaths>
+                    <CodeGeneration>
+                        <Optimizations>
+                            <OptimizationLevel Value="3"/>
+                        </Optimizations>
+                    </CodeGeneration>
+                    <Linking>
+                        <Debugging>
+                            <GenerateDebugInfo Value="False"/>
+                            <StripSymbols Value="True"/>
+                        </Debugging>
+                        <Options>
+                            <Win32>
+                                <GraphicApplication Value="True"/>
+                            </Win32>
+                        </Options>
+                    </Linking>
+                </CompilerOptions>
+            </Item1>
+        </BuildModes>
+        <RunParams>
+            <FormatVersion Value="2"/>
+        </RunParams>
+        <RequiredPackages>
+            <Item>
+                <PackageName Value="LCL"/>
+            </Item>
+            <Item>
+                <PackageName Value="LCL"/>
+            </Item>
+            <Item>
+                <PackageName Value="LazUtils"/>
+            </Item>
+            <Item>
+                <PackageName Value="FCL"/>
+            </Item>
+        </RequiredPackages>
+        <Units>
+            <Unit>
+                <Filename Value="zupdatecenter.lpr"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.Types.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.Version.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.SHA256.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.JsonUtil.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.Storage.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.Net.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.Package.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.Engine.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.Theme.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.AppOptions.pas"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.SettingsForm.pas"/>
+                <ComponentName Value="UpdateCenterSettingsForm"/>
+                <HasResources Value="True"/>
+                <ResourceBaseClass Value="Form"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+            <Unit>
+                <Filename Value="..\src\Z.UpdateCenter.MainForm.pas"/>
+                <ComponentName Value="UpdateCenterMainForm"/>
+                <HasResources Value="True"/>
+                <ResourceBaseClass Value="Form"/>
+                <IsPartOfProject Value="True"/>
+            </Unit>
+        </Units>
+    </ProjectOptions>
+    <CompilerOptions>
+        <Version Value="11"/>
+        <PathDelim Value="\"/>
+        <Target>
+            <Filename Value="..\bin\zupdatecenter"/>
+        </Target>
+        <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <OtherUnitFiles Value="..\src"/>
+            <UnitOutputDirectory Value="Temp\dcu\ZUpdateCenterUI"/>
+        </SearchPaths>
+        <CodeGeneration>
+            <Optimizations>
+                <OptimizationLevel Value="3"/>
+            </Optimizations>
+        </CodeGeneration>
+        <Linking>
+            <Debugging>
+                <GenerateDebugInfo Value="False"/>
+                <StripSymbols Value="True"/>
+            </Debugging>
+            <Options>
+                <Win32>
+                    <GraphicApplication Value="True"/>
+                </Win32>
+            </Options>
+        </Linking>
+    </CompilerOptions>
+    <Debugging>
+        <Exceptions>
+            <Item>
+                <Name Value="EAbort"/>
+            </Item>
+            <Item>
+                <Name Value="EFOpenError"/>
+            </Item>
+        </Exceptions>
+    </Debugging>
+</CONFIG>

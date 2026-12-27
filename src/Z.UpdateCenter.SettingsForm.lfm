@@ -1,0 +1,269 @@
+object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
+  Left = 0
+  Top = 0
+  Caption = '更新策略与数据源 · Z-UpdateCenter'
+  ClientHeight = 680
+  ClientWidth = 820
+  Color = clBtnFace
+  DoubleBuffered = True
+  Font.Height = -13
+  Font.Name = 'Microsoft YaHei UI'
+  ParentFont = False
+  Position = poOwnerFormCenter
+  OnCreate = FormCreate
+  OnShow = FormShow
+  LCLVersion = '3.0'
+  object LblTitle: TLabel
+    Left = 28
+    Top = 20
+    Width = 400
+    Height = 30
+    Caption = '更新策略与数据源'
+    Font.Height = -20
+    Font.Name = 'Microsoft YaHei UI'
+    Font.Style = [fsBold]
+    ParentFont = False
+    Transparent = True
+  end
+  object LblSubtitle: TLabel
+    Left = 28
+    Top = 54
+    Width = 600
+    Height = 18
+    Caption = '控制检查时机、自动安装与远程更新源；保存后立即生效并写入本机 settings.json。'
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+  end
+  object LblSecBehavior: TLabel
+    Left = 28
+    Top = 92
+    Width = 200
+    Height = 20
+    Caption = '自动检查与安装'
+    Font.Height = -14
+    Font.Name = 'Microsoft YaHei UI'
+    Font.Style = [fsBold]
+    ParentFont = False
+    Transparent = True
+  end
+  object LblPolicy: TLabel
+    Left = 28
+    Top = 122
+    Width = 120
+    Height = 18
+    Caption = '运行方式'
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+  end
+  object CbPolicy: TComboBox
+    Left = 28
+    Top = 142
+    Width = 220
+    Height = 24
+    ItemHeight = 16
+    Style = csDropDownList
+    Items.Strings = (
+      '仅手动检查'
+      '启动时检查'
+      '定时检查')
+    TabOrder = 0
+  end
+  object LblInterval: TLabel
+    Left = 272
+    Top = 122
+    Width = 140
+    Height = 18
+    Caption = '定时间隔（分钟）'
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+  end
+  object EdInterval: TEdit
+    Left = 272
+    Top = 142
+    Width = 110
+    Height = 24
+    TabOrder = 1
+    Text = '360'
+  end
+  object ChkAutoApply: TCheckBox
+    Left = 28
+    Top = 188
+    Width = 700
+    Height = 20
+    Caption = '发现更新后自动下载并安装（推荐用于随工具套件捆绑的更新中心）'
+    TabOrder = 2
+  end
+  object ChkPrerelease: TCheckBox
+    Left = 28
+    Top = 216
+    Width = 500
+    Height = 20
+    Caption = '接收预览版（pre-release）更新'
+    TabOrder = 3
+  end
+  object LblSecSource: TLabel
+    Left = 28
+    Top = 256
+    Width = 320
+    Height = 20
+    Caption = '远程更新源（按顺序回退，每行一个 JSON 索引地址）'
+    Font.Height = -14
+    Font.Name = 'Microsoft YaHei UI'
+    Font.Style = [fsBold]
+    ParentFont = False
+    Transparent = True
+  end
+  object MemoSources: TMemo
+    Left = 28
+    Top = 282
+    Width = 764
+    Height = 112
+    BorderStyle = bsNone
+    ScrollBars = ssBoth
+    TabOrder = 4
+  end
+  object LblSourceHint: TLabel
+    Left = 28
+    Top = 402
+    Width = 764
+    Height = 34
+    AutoSize = False
+    Caption = '依次尝试，第一个可用源即停止；默认包含 Gitee、GitHub 与 zpascal.net 三个镜像。离线时保留上一次成功索引的本地缓存。'
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+    WordWrap = True
+  end
+  object LblSecOther: TLabel
+    Left = 28
+    Top = 446
+    Width = 240
+    Height = 20
+    Caption = '数据与外观'
+    Font.Height = -14
+    Font.Name = 'Microsoft YaHei UI'
+    Font.Style = [fsBold]
+    ParentFont = False
+    Transparent = True
+  end
+  object LblDataDirCaption: TLabel
+    Left = 28
+    Top = 478
+    Width = 70
+    Height = 18
+    Caption = '数据目录'
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+  end
+  object LblDataDir: TLabel
+    Left = 108
+    Top = 478
+    Width = 300
+    Height = 18
+    Caption = '程序目录\data（便携模式）'
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+  end
+  object BtnOpenData: TButton
+    Left = 28
+    Top = 504
+    Width = 132
+    Height = 32
+    Caption = '打开数据目录'
+    TabOrder = 5
+    OnClick = BtnOpenDataClick
+  end
+  object LblTimeout: TLabel
+    Left = 460
+    Top = 474
+    Width = 120
+    Height = 18
+    Caption = '网络超时（秒）'
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+  end
+  object EdTimeout: TEdit
+    Left = 460
+    Top = 494
+    Width = 90
+    Height = 24
+    TabOrder = 6
+    Text = '30'
+  end
+  object LblTheme: TLabel
+    Left = 600
+    Top = 474
+    Width = 100
+    Height = 18
+    Caption = '界面主题'
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+  end
+  object CbTheme: TComboBox
+    Left = 600
+    Top = 494
+    Width = 192
+    Height = 24
+    ItemHeight = 16
+    Style = csDropDownList
+    Items.Strings = (
+      '浅色'
+      '深色')
+    TabOrder = 7
+  end
+  object LblStatus: TLabel
+    Left = 28
+    Top = 592
+    Width = 764
+    Height = 20
+    AutoSize = False
+    Caption = ''
+    Font.Height = -12
+    Font.Name = 'Microsoft YaHei UI'
+    ParentFont = False
+    Transparent = True
+  end
+  object BtnResetDefaults: TButton
+    Left = 28
+    Top = 626
+    Width = 140
+    Height = 34
+    Caption = '恢复默认'
+    TabOrder = 8
+    OnClick = BtnResetDefaultsClick
+  end
+  object BtnCancel: TButton
+    Left = 512
+    Top = 626
+    Width = 130
+    Height = 34
+    Cancel = True
+    Caption = '取消'
+    ModalResult = 2
+    TabOrder = 9
+  end
+  object BtnSave: TButton
+    Left = 660
+    Top = 626
+    Width = 132
+    Height = 34
+    Caption = '保存并应用'
+    TabOrder = 10
+    OnClick = BtnSaveClick
+  end
+end
