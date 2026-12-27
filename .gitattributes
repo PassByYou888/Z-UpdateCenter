@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.pas text eol=lf
+*.lpr text eol=lf
+*.lfm text eol=lf
+*.pms text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.ps1 text eol=lf
+*.png binary
+*.zip binary
+*.exe binary

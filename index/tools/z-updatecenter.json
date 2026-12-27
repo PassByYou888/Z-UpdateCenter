@@ -1,0 +1,28 @@
+{
+  "id": "z-updatecenter",
+  "name": "Z-UpdateCenter",
+  "summary": "Z 系工具体系统一更新中心：统一检查、SHA-256 校验下载、备份替换、一键回滚、CLI 与 MCP。",
+  "homepage": "https://github.com/PassByYou888/Z-UpdateCenter",
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "notes": "Z 系工具体系统一更新中心 v1.0.0 首个公开版本。\n\n• 统一工具清单与详情：已安装 / 可用更新 / 未安装 / 仅本地登记\n• 安全更新管线：下载镜像回退、大小与 SHA-256 校验、ZIP 防穿越解压、备份替换与失败回滚\n• 启动时检查 / 定时检查 / 仅手动 + 自动安装 + 预览版开关\n• 浅色与深色主题，中英文 README 与完整产品文档\n• 自带 zupdate-cli.exe 与 zupdate-mcp.exe（8 个 MCP 工具）",
+      "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：v1.0.0 起\n回滚策略：更新前自动备份到 data\\backup，可从主界面或 CLI 一键回滚",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-UpdateCenter-1.0.0-win64.zip",
+          "url": "https://github.com/PassByYou888/Z-UpdateCenter/releases/download/v1.0.0/Z-UpdateCenter-1.0.0-win64.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-UpdateCenter/releases/download/v1.0.0/Z-UpdateCenter-1.0.0-win64.zip"
+          ],
+          "sha256": "6f4000211803040cb2e36732101413613063a24baebd4ac283dfe7932e9191dc",
+          "size": 1876037
+        }
+      ]
+    }
+  ]
+}

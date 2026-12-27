@@ -1,0 +1,26 @@
+# Build output and local scratch files
+/Temp/
+/app/Temp/
+/bin/*.exe
+/bin/*.o
+/bin/*.ppu
+/bin/*.lfm
+/bin/*.res
+/bin/*.dll
+/bin/data/
+/bin/smoke_gui_result.json
+/dist/
+*.log
+*.tmp
+
+# Local demo / e2e workspaces (never committed)
+/tests/e2e_out/
+/tests/results/
+
+# Pascal compiled units
+*.ppu
+*.o
+*.compiled
+*.or
+*.rsj
+*.resource

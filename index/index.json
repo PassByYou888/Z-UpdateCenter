@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "tools": [
+    {
+      "id": "z-fontbuilder",
+      "name": "Z-FontBuilder",
+      "summary": "纯 Pascal 字体子集化与构建工具；Windows x64 便携版。",
+      "homepage": "https://github.com/PassByYou888/Z-FontBuilder",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "1.1.0",
+          "date": "2026-11-30",
+          "notes": "字体构建工具稳定版：字形子集化、批量构建与预览导出。\n\n• 支持多字体批量构建\n• 改进字库索引与命令行参数校验\n• 修复部分字体导出字重映射问题",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-FontBuilder-1.1.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-FontBuilder/releases/download/v1.1.0/Z-FontBuilder-1.1.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-FontBuilder/releases/download/v1.1.0/Z-FontBuilder-1.1.0-win64.zip"
+              ],
+              "sha256": "2ce93e371929744b3b01ee2f5e5b17f05c5342a02be1e3acdfb7c21e2212d0cb",
+              "size": 32260009
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z-snap",
+      "name": "Z-Snap",
+      "summary": "截图、标注、长图拼接与取色工具；Windows x64 便携版。",
+      "homepage": "https://github.com/PassByYou888/Z-Snap",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-20",
+          "notes": "长截图拼接改进了重复区域识别。\n\n• 标注工具支持撤销与重做\n• 新增纯客户区截图模式\n• 优化高 DPI 下的工具栏与标注坐标",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "ZSnap-2.0.0-win64-portable.zip",
+              "url": "https://github.com/PassByYou888/Z-Snap/releases/download/v2.0.0/ZSnap-2.0.0-win64-portable.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-Snap/releases/download/v2.0.0/ZSnap-2.0.0-win64-portable.zip"
+              ],
+              "sha256": "e0f58181a96d485d3e605f5edba46ea921c83d31feb3b88b7fd2d573197e03f4",
+              "size": 24084337
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z-updatecenter",
+      "name": "Z-UpdateCenter",
+      "summary": "Z 系工具体系统一更新中心：统一检查、SHA-256 校验下载、备份替换、一键回滚、CLI 与 MCP。",
+      "homepage": "https://github.com/PassByYou888/Z-UpdateCenter",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "notes": "Z 系工具体系统一更新中心 v1.0.0 首个公开版本。\n\n• 统一工具清单与详情：已安装 / 可用更新 / 未安装 / 仅本地登记\n• 安全更新管线：下载镜像回退、大小与 SHA-256 校验、ZIP 防穿越解压、备份替换与失败回滚\n• 启动时检查 / 定时检查 / 仅手动 + 自动安装 + 预览版开关\n• 浅色与深色主题，中英文 README 与完整产品文档\n• 自带 zupdate-cli.exe 与 zupdate-mcp.exe（8 个 MCP 工具）",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：v1.0.0 起\n回滚策略：更新前自动备份到 data\\backup，可从主界面或 CLI 一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-UpdateCenter-1.0.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-UpdateCenter/releases/download/v1.0.0/Z-UpdateCenter-1.0.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-UpdateCenter/releases/download/v1.0.0/Z-UpdateCenter-1.0.0-win64.zip"
+              ],
+              "sha256": "6f4000211803040cb2e36732101413613063a24baebd4ac283dfe7932e9191dc",
+              "size": 1876037
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

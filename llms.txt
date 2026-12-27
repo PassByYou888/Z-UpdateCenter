@@ -1,0 +1,53 @@
+# Z-UpdateCenter / llms.txt
+
+> Canonical entry for AI agents and MCP hosts. Version 1.0.0, schema 1, MIT License.
+
+## What it is
+
+Z-UpdateCenter is the unified updater for the Z-series Windows tool family. It manages 20–30 independently versioned tools from one remote JSON index and one desktop window (plus CLI and MCP stdio server). It verifies downloads with size + SHA-256, backs up old versions, replaces them safely, and supports one-click rollback and append-only history.
+
+## Entry points
+
+- GUI: `zupdatecenter.exe` (LCL, portable `data\` directory next to the exe).
+- CLI: `zupdate-cli.exe list|check|update <id|all>|rollback <id>|history|selftest [--data-dir=] [--index=] [--json]`.
+- MCP stdio: `zupdate-mcp.exe --data-dir=<folder> [--index=<url>]`, newline-delimited JSON-RPC 2.0.
+
+## MCP tools
+
+`updatecenter_status`, `updatecenter_list_tools`, `updatecenter_check`, `updatecenter_update_tool`, `updatecenter_update_all`, `updatecenter_rollback_tool`, `updatecenter_get_history`, `updatecenter_set_policy`.
+
+## Update index schema (schema 1)
+
+Top level: `{ "schema": 1, "tools": [ ... ] }`.
+
+Tool fields: `id`, `name`, `summary`, `homepage`, `channel`, `releases[]`.
+
+Release fields: `version`, `date`, `notes`, `maintenance`, `artifacts[]`.
+
+Artifact fields: `platform` (`windows-x64` / `windows` / `win64` / `any`), `kind` (`zip`), `file`, `url`, `mirrors[]`, `sha256` (64 lowercase hex), `size` (bytes).
+
+## Default index mirrors
+
+- https://gitee.com/passbyyou888/Z-UpdateCenter/raw/main/index/index.json
+- https://raw.githubusercontent.com/PassByYou888/Z-UpdateCenter/main/index/index.json
+- https://zpascal.net/download/pushed/z-updatecenter/index.json
+
+## Data layout
+
+- `data\installed.json` — installed registry.
+- `data\settings.json` — policy, interval, auto_apply, include_prerelease, timeout, index URLs, theme, last check.
+- `data\history.jsonl` — append-only history.
+- `data\cache\index-cache.json` — last valid remote index cache.
+- `data\cache\staging\` — extraction staging.
+- `data\backup\<tool-id>\<time_version>\` — pre-update backups (`meta.json` + `files\`).
+- `tools\<tool-id>\` — installed tools.
+
+## Links
+
+- GitHub: https://github.com/PassByYou888/Z-UpdateCenter
+- Gitee: https://gitee.com/passbyyou888/Z-UpdateCenter
+- Project page: https://zpascal.net/project.html?id=z-updatecenter
+
+## Boundaries
+
+Windows x64 only for v1.0.0; ZIP packages only; no EXE installer silent upgrade; no child-process execution during updates; no code-signature verification. See `docs/verification.md` and `PLATFORM_COMPATIBILITY.md`.

@@ -1,0 +1,28 @@
+{
+  "id": "z-snap",
+  "name": "Z-Snap",
+  "summary": "截图、标注、长图拼接与取色工具；Windows x64 便携版。",
+  "homepage": "https://github.com/PassByYou888/Z-Snap",
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "2.0.0",
+      "date": "2026-12-20",
+      "notes": "长截图拼接改进了重复区域识别。\n\n• 标注工具支持撤销与重做\n• 新增纯客户区截图模式\n• 优化高 DPI 下的工具栏与标注坐标",
+      "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "ZSnap-2.0.0-win64-portable.zip",
+          "url": "https://github.com/PassByYou888/Z-Snap/releases/download/v2.0.0/ZSnap-2.0.0-win64-portable.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-Snap/releases/download/v2.0.0/ZSnap-2.0.0-win64-portable.zip"
+          ],
+          "sha256": "e0f58181a96d485d3e605f5edba46ea921c83d31feb3b88b7fd2d573197e03f4",
+          "size": 24084337
+        }
+      ]
+    }
+  ]
+}
