@@ -163,10 +163,29 @@
                   {
                       "id":  "z-iconstudio",
                       "name":  "Z-IconStudio",
-                      "summary":  "LCL 图标与资源浏览器工作台：内置 20 图标，浅/深色双主题、分类/格式/搜索/收藏/排序、详情预览，提供 CLI 7 命令与 7 工具 MCP。",
+                      "summary":  "应用级图标与图像工作台：目录/文件直达浏览、PNG/JPG/BMP/GIF/TGA/TIFF 查看与编辑、多尺寸 ICO 编译与图层提取，15 命令 CLI 与 15 工具 MCP。",
                       "homepage":  "https://github.com/PassByYou888/Z-IconStudio",
                       "channel":  "stable",
                       "releases":  [
+                                       {
+                                           "version":  "2.0.0",
+                                           "date":  "2026-12-28",
+                                           "notes":  "Z-IconStudio v2.0.0 应用级图标与图像工作台。\r\n\r\n• 桌面工作台支持 --path=\u003c目录\u003e / --file=\u003c文件\u003e 启动参数，直接浏览真实目录图标与图片（最多 2000 文件，递归 8 层）\r\n• 新增纯 FCL 图像核心：读取 ICO/PNG/JPG/JPEG/BMP/GIF/TGA/TIFF，写出 ICO/PNG/JPG/BMP/TGA/TIFF；自研 ICO 多尺寸编码\r\n• 专业工作台：分组侧栏、真实缩略图网格、检查器、格式/搜索/收藏/排序、浅/深色双主题\r\n• 图像编辑器（缩放/裁剪/旋转/翻转/灰度/亮度对比度/撤销/另存/转 ICO）与多尺寸 ICO 编译器（16..256，fit/stretch/crop）\r\n• CLI 15 命令与 MCP 15 工具（iconstudio_*），冒烟 24/24 PASS，附 8 张单窗口截图与 31 个样例素材\r\n• Windows x64 便携包；仅 Windows 构建，SVG 仅元数据",
+                                           "maintenance":  "维护人：Z 系工具组",
+                                           "artifacts":  [
+                                                             {
+                                                                 "platform":  "windows-x64",
+                                                                 "kind":  "zip",
+                                                                 "file":  "Z-IconStudio-2.0.0-win64.zip",
+                                                                 "url":  "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip",
+                                                                 "mirrors":  [
+                                                                                 "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip"
+                                                                             ],
+                                                                 "sha256":  "47437265f727b10bdde162270260274aa76aef0156d5adcb04030828c0dc63ec",
+                                                                 "size":  2852656
+                                                             }
+                                                         ]
+                                       },
                                        {
                                            "version":  "1.0.0",
                                            "date":  "2026-12-28",
