@@ -1,267 +1,284 @@
-﻿{
-    "schema":  1,
-    "tools":  [
-                  {
-                      "id":  "z-agentchat",
-                      "name":  "Z-AgentChat",
-                      "summary":  "Z 系多模型对话客户端：内置 MCP 工具网关、语音 Studio 联动与本地工作区；Windows x64 便携版。",
-                      "homepage":  "https://github.com/PassByYou888/Z-AgentChat",
-                      "channel":  "stable",
-                      "releases":  [
-                                       {
-                                           "version":  "3.4.2",
-                                           "date":  "2026-12-27",
-                                           "notes":  "Z-AgentChat 3.4.2：内置网关与语音工具链更新。\n\n• 默认配置内置可移植 ztts / zasr stdio MCP，自启即可提供 12 个语音工具（4 TTS + 8 ASR）\n• Z-AgentHub stdio MCP 支持 env:VAR、${VAR} 与 %VAR% 环境变量占位符展开\n• 主题与语音 Studio 统一为 Flux Workbench 靛蓝/冷雾配色\n• 重建 Windows 安装包与便携 ZIP",
-                                           "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "zagentchat-win64-v3.4.2-portable.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-AgentChat/releases/download/v3.4.2/zagentchat-win64-v3.4.2-portable.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/z-agentchat/releases/download/v3.4.2/zagentchat-win64-v3.4.2-portable.zip"
-                                                                             ],
-                                                                 "sha256":  "0a47256951a510001730dca288e064670d0da6b08dc5d7c2a7be8dd5841499c0",
-                                                                 "size":  86984219
-                                                             }
-                                                         ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "id":  "zcaption",
-                      "name":  "zCaption Studio",
-                      "summary":  "本地图像描述与提示词反推工作台（Florence-2 / BLIP / OFA-CN）；Windows x64 便携版。",
-                      "homepage":  "https://github.com/PassByYou888/zCaption-LF",
-                      "channel":  "stable",
-                      "releases":  [
-                                       {
-                                           "version":  "0.2.0",
-                                           "date":  "2026-12-28",
-                                           "notes":  "本地图像描述工作台 v0.2.0。\n\n• 内置 Florence-2 / BLIP / OFA-CN 多模型描述能力\n• 为 Z 系图像生成链补齐提示词反推与素材内容理解\n• Windows x64 便携版，可直接由 Z-UpdateCenter 安装与更新",
-                                           "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：0.2.x\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "ZCaption-Studio-0.2.0-win64.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-Studio/releases/download/z-tools-1.0.0/ZCaption-Studio-0.2.0-win64.zip",
-                                                                 "mirrors":  [
-
-                                                                             ],
-                                                                 "sha256":  "8fe79599cc20544d41b89b0dd0e802d2945c8c1b4ad6db6b40ae8ade2b104d63",
-                                                                 "size":  50170031
-                                                             }
-                                                         ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "id":  "zfiletunnel",
-                      "name":  "zFileTunnel-LF",
-                      "summary":  "点对点文件与数据隧道，让分布在不同机器的 Z 系工具安全交换产物；Windows x64 便携版。",
-                      "homepage":  "https://github.com/PassByYou888/zFileTunnel-LF",
-                      "channel":  "stable",
-                      "releases":  [
-                                       {
-                                           "version":  "4.0.0",
-                                           "date":  "2026-12-28",
-                                           "notes":  "zFileTunnel-LF v4.0.0 便携版。\n\n• 点对点文件与数据隧道\n• 支持 Z 系跨机工具链产物交换\n• Windows x64 便携版，可直接由 Z-UpdateCenter 安装与更新",
-                                           "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：4.x\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "zFileTunnel-LF_v4.0.0_windows-x64-portable.zip",
-                                                                 "url":  "https://github.com/PassByYou888/zFileTunnel-LF/releases/download/v4.0.0/zFileTunnel-LF_v4.0.0_windows-x64-portable.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/zFileTunnel-LF/releases/download/v4.0.0/zFileTunnel-LF_v4.0.0_windows-x64-portable.zip"
-                                                                             ],
-                                                                 "sha256":  "aa7ee00ee3524e0ae728bd9f7a2f4412a4be4d99e4e9cd08dc681f9dd32396c6",
-                                                                 "size":  8640168
-                                                             }
-                                                         ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "id":  "z-fontbuilder",
-                      "name":  "Z-FontBuilder",
-                      "summary":  "纯 Pascal 字体子集化与构建工具；Windows x64 便携版。",
-                      "homepage":  "https://github.com/PassByYou888/Z-FontBuilder",
-                      "channel":  "stable",
-                      "releases":  [
-                                       {
-                                           "version":  "1.1.2",
-                                           "date":  "2026-12-27",
-                                           "notes":  "修复中文系统字体名在 CLI / MCP 与 .zFont 落盘文件名上的编码问题。\n\n• CLI 参数统一 UTF-8 解码，--font=微软雅黑 与旧版位置参数均可直接使用\n• 新增 ASCII 安全 .zFont 文件名：中文族名转为 U\u003chex4\u003e 形式，规避 FPC Windows 非 ASCII 路径乱码\n• MCP stdio 改原始 UTF-8 读写，中文 font 名不再变成问号",
-                                           "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "Z-FontBuilder-1.1.2-win64.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-FontBuilder/releases/download/v1.1.2/Z-FontBuilder-1.1.2-win64.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/Z-FontBuilder/releases/download/v1.1.2/Z-FontBuilder-1.1.2-win64.zip"
-                                                                             ],
-                                                                 "sha256":  "bb9ee358b1259143d4cec28327e59b6f041ba5bbea31ed2c339d73a85f663af1",
-                                                                 "size":  21063494
-                                                             }
-                                                         ]
-                                       },
-                                       {
-                                           "version":  "1.1.0",
-                                           "date":  "2026-11-30",
-                                           "notes":  "字体构建工具稳定版：字形子集化、批量构建与预览导出。\n\n• 支持多字体批量构建\n• 改进字库索引与命令行参数校验\n• 修复部分字体导出字重映射问题",
-                                           "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "Z-FontBuilder-1.1.0-win64.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-FontBuilder/releases/download/v1.1.0/Z-FontBuilder-1.1.0-win64.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/Z-FontBuilder/releases/download/v1.1.0/Z-FontBuilder-1.1.0-win64.zip"
-                                                                             ],
-                                                                 "sha256":  "2ce93e371929744b3b01ee2f5e5b17f05c5342a02be1e3acdfb7c21e2212d0cb",
-                                                                 "size":  32260009
-                                                             }
-                                                         ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "id":  "z-fontstudio",
-                      "name":  "Z-FontStudio",
-                      "summary":  "纯 FPC/Lazarus 字体工作台：把系统字体构建成 Z 光栅引擎 .zFont（锐利美化 + CORE 字符集），提供 LCL 桌面 UI、CLI 与 11 工具 MCP。",
-                      "homepage":  "https://github.com/PassByYou888/Z-FontStudio",
-                      "channel":  "stable",
-                      "releases":  [
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-12-27",
-                                           "notes":  "Z-FontStudio v1.0.0 首个公开版本。\n\n• 纯 FPC 3.2.2 + Lazarus LCL，彻底剥离 Delphi/FMX UI，自带 Z 字体引擎闭包与第三方许可\n• 保留锐利美化与 CORE 字符集（中文/中文符号/英文/英文符号/BMP Emoji）\n• 四页 LCL 工作台（工作台/资产库/预设/设置，浅/深色双主题）\n• CLI 11 命令（全部支持 --json）与标准 MCP stdio 11 工具\n• 附 2 个真实 .zFont 示例、完整双语文档与 8 张真实界面截图",
-                                           "maintenance":  "维护人：Z 系工具组",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "Z-FontStudio-1.0.0-win64.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-FontStudio/releases/download/v1.0.0/Z-FontStudio-1.0.0-win64.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/Z-FontStudio/releases/download/v1.0.0/Z-FontStudio-1.0.0-win64.zip"
-                                                                             ],
-                                                                 "sha256":  "cf2b82f94abdd7b47be97f7862a5ac1be1d02acb3e4a87acc9d756f2fbc8e1e5",
-                                                                 "size":  39383006
-                                                             }
-                                                         ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "id":  "z-iconstudio",
-                      "name":  "Z-IconStudio",
-                      "summary":  "应用级图标与图像工作台：目录/文件直达浏览、PNG/JPG/BMP/GIF/TGA/TIFF 查看与编辑、多尺寸 ICO 编译与图层提取，15 命令 CLI 与 15 工具 MCP。",
-                      "homepage":  "https://github.com/PassByYou888/Z-IconStudio",
-                      "channel":  "stable",
-                      "releases":  [
-                                       {
-                                           "version":  "2.0.0",
-                                           "date":  "2026-12-28",
-                                           "notes":  "Z-IconStudio v2.0.0 应用级图标与图像工作台。\r\n\r\n• 桌面工作台支持 --path=\u003c目录\u003e / --file=\u003c文件\u003e 启动参数，直接浏览真实目录图标与图片（最多 2000 文件，递归 8 层）\r\n• 新增纯 FCL 图像核心：读取 ICO/PNG/JPG/JPEG/BMP/GIF/TGA/TIFF，写出 ICO/PNG/JPG/BMP/TGA/TIFF；自研 ICO 多尺寸编码\r\n• 专业工作台：分组侧栏、真实缩略图网格、检查器、格式/搜索/收藏/排序、浅/深色双主题\r\n• 图像编辑器（缩放/裁剪/旋转/翻转/灰度/亮度对比度/撤销/另存/转 ICO）与多尺寸 ICO 编译器（16..256，fit/stretch/crop）\r\n• CLI 15 命令与 MCP 15 工具（iconstudio_*），冒烟 24/24 PASS，附 8 张单窗口截图与 31 个样例素材\r\n• Windows x64 便携包；仅 Windows 构建，SVG 仅元数据",
-                                           "maintenance":  "维护人：Z 系工具组",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "Z-IconStudio-2.0.0-win64.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip"
-                                                                             ],
-                                                                 "sha256":  "47437265f727b10bdde162270260274aa76aef0156d5adcb04030828c0dc63ec",
-                                                                 "size":  2852656
-                                                             }
-                                                         ]
-                                       },
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-12-28",
-                                           "notes":  "Z-IconStudio v1.0.0 首个公开版本。\n\n• FPC/Lazarus LCL 图标与资源浏览器工作台（.lfm + .pas 成对），内置 20 图标，支持分类/格式/搜索/收藏/排序、详情预览与浅/深色双主题\n• CLI 7 命令与标准 MCP stdio 7 工具（iconstudio_*），全部输出 UTF-8 JSON\n• 附 4 张单窗口截图、3 个示例图标、完整文档、安装脚本与冒烟测试 13/13 PASS\n• Windows x64 便携包；跨平台与 Z-AgentHub 界面实接边界已在 verification 注明",
-                                           "maintenance":  "维护人：Z 系工具组",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "Z-IconStudio-1.0.0-win64.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-IconStudio/releases/download/v1.0.0/Z-IconStudio-1.0.0-win64.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v1.0.0/Z-IconStudio-1.0.0-win64.zip"
-                                                                             ],
-                                                                 "sha256":  "ef1d030951184074a269c1aa5f91ce72aedf079e674332f7b8c9ecf3398af26c",
-                                                                 "size":  1715699
-                                                             }
-                                                         ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "id":  "z-snap",
-                      "name":  "Z-Snap",
-                      "summary":  "截图、标注、长图拼接与取色工具；Windows x64 便携版。",
-                      "homepage":  "https://github.com/PassByYou888/Z-Snap",
-                      "channel":  "stable",
-                      "releases":  [
-                                       {
-                                           "version":  "2.0.0",
-                                           "date":  "2026-12-20",
-                                           "notes":  "长截图拼接改进了重复区域识别。\n\n• 标注工具支持撤销与重做\n• 新增纯客户区截图模式\n• 优化高 DPI 下的工具栏与标注坐标",
-                                           "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "ZSnap-2.0.0-win64-portable.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-Snap/releases/download/v2.0.0/ZSnap-2.0.0-win64-portable.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/Z-Snap/releases/download/v2.0.0/ZSnap-2.0.0-win64-portable.zip"
-                                                                             ],
-                                                                 "sha256":  "e0f58181a96d485d3e605f5edba46ea921c83d31feb3b88b7fd2d573197e03f4",
-                                                                 "size":  24084337
-                                                             }
-                                                         ]
-                                       }
-                                   ]
-                  },
-                  {
-                      "id":  "z-updatecenter",
-                      "name":  "Z-UpdateCenter",
-                      "summary":  "Z 系工具体系统一更新中心：统一检查、SHA-256 校验下载、备份替换、一键回滚、CLI 与 MCP。",
-                      "homepage":  "https://github.com/PassByYou888/Z-UpdateCenter",
-                      "channel":  "stable",
-                      "releases":  [
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-12-27",
-                                           "notes":  "Z 系工具体系统一更新中心 v1.0.0 首个公开版本。\n\n• 统一工具清单与详情：已安装 / 可用更新 / 未安装 / 仅本地登记\n• 安全更新管线：下载镜像回退、大小与 SHA-256 校验、ZIP 防穿越解压、备份替换与失败回滚\n• 启动时检查 / 定时检查 / 仅手动 + 自动安装 + 预览版开关\n• 浅色与深色主题，中英文 README 与完整产品文档\n• 自带 zupdate-cli.exe 与 zupdate-mcp.exe（8 个 MCP 工具）",
-                                           "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：v1.0.0 起\n回滚策略：更新前自动备份到 data\\backup，可从主界面或 CLI 一键回滚",
-                                           "artifacts":  [
-                                                             {
-                                                                 "platform":  "windows-x64",
-                                                                 "kind":  "zip",
-                                                                 "file":  "Z-UpdateCenter-1.0.0-win64.zip",
-                                                                 "url":  "https://github.com/PassByYou888/Z-UpdateCenter/releases/download/v1.0.0/Z-UpdateCenter-1.0.0-win64.zip",
-                                                                 "mirrors":  [
-                                                                                 "https://gitee.com/passbyyou888/Z-UpdateCenter/releases/download/v1.0.0/Z-UpdateCenter-1.0.0-win64.zip"
-                                                                             ],
-                                                                 "sha256":  "6f4000211803040cb2e36732101413613063a24baebd4ac283dfe7932e9191dc",
-                                                                 "size":  1876037
-                                                             }
-                                                         ]
-                                       }
-                                   ]
-                  }
-              ]
+{
+  "schema": 1,
+  "tools": [
+    {
+      "id": "z-agentchat",
+      "name": "Z-AgentChat",
+      "summary": "Z 系多模型对话客户端：内置 MCP 工具网关、语音 Studio 联动与本地工作区；Windows x64 便携版。",
+      "homepage": "https://github.com/PassByYou888/Z-AgentChat",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "3.4.2",
+          "date": "2026-12-27",
+          "notes": "Z-AgentChat 3.4.2：内置网关与语音工具链更新。\n\n• 默认配置内置可移植 ztts / zasr stdio MCP，自启即可提供 12 个语音工具（4 TTS + 8 ASR）\n• Z-AgentHub stdio MCP 支持 env:VAR、${VAR} 与 %VAR% 环境变量占位符展开\n• 主题与语音 Studio 统一为 Flux Workbench 靛蓝/冷雾配色\n• 重建 Windows 安装包与便携 ZIP",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "zagentchat-win64-v3.4.2-portable.zip",
+              "url": "https://github.com/PassByYou888/Z-AgentChat/releases/download/v3.4.2/zagentchat-win64-v3.4.2-portable.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/z-agentchat/releases/download/v3.4.2/zagentchat-win64-v3.4.2-portable.zip"
+              ],
+              "sha256": "0a47256951a510001730dca288e064670d0da6b08dc5d7c2a7be8dd5841499c0",
+              "size": 86984219
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z-fontbuilder",
+      "name": "Z-FontBuilder",
+      "summary": "纯 Pascal 字体子集化与构建工具；Windows x64 便携版。",
+      "homepage": "https://github.com/PassByYou888/Z-FontBuilder",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-27",
+          "notes": "修复中文系统字体名在 CLI / MCP 与 .zFont 落盘文件名上的编码问题。\n\n• CLI 参数统一 UTF-8 解码，--font=微软雅黑 与旧版位置参数均可直接使用\n• 新增 ASCII 安全 .zFont 文件名：中文族名转为 U<hex4> 形式，规避 FPC Windows 非 ASCII 路径乱码\n• MCP stdio 改原始 UTF-8 读写，中文 font 名不再变成问号",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-FontBuilder-1.1.2-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-FontBuilder/releases/download/v1.1.2/Z-FontBuilder-1.1.2-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-FontBuilder/releases/download/v1.1.2/Z-FontBuilder-1.1.2-win64.zip"
+              ],
+              "sha256": "bb9ee358b1259143d4cec28327e59b6f041ba5bbea31ed2c339d73a85f663af1",
+              "size": 21063494
+            }
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-30",
+          "notes": "字体构建工具稳定版：字形子集化、批量构建与预览导出。\n\n• 支持多字体批量构建\n• 改进字库索引与命令行参数校验\n• 修复部分字体导出字重映射问题",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-FontBuilder-1.1.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-FontBuilder/releases/download/v1.1.0/Z-FontBuilder-1.1.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-FontBuilder/releases/download/v1.1.0/Z-FontBuilder-1.1.0-win64.zip"
+              ],
+              "sha256": "2ce93e371929744b3b01ee2f5e5b17f05c5342a02be1e3acdfb7c21e2212d0cb",
+              "size": 32260009
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z-fontstudio",
+      "name": "Z-FontStudio",
+      "summary": "纯 FPC/Lazarus 字体工作台：把系统字体构建成 Z 光栅引擎 .zFont（锐利美化 + CORE 字符集），提供 LCL 桌面 UI、CLI 与 11 工具 MCP。",
+      "homepage": "https://github.com/PassByYou888/Z-FontStudio",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "notes": "Z-FontStudio v1.0.0 首个公开版本。\n\n• 纯 FPC 3.2.2 + Lazarus LCL，彻底剥离 Delphi/FMX UI，自带 Z 字体引擎闭包与第三方许可\n• 保留锐利美化与 CORE 字符集（中文/中文符号/英文/英文符号/BMP Emoji）\n• 四页 LCL 工作台（工作台/资产库/预设/设置，浅/深色双主题）\n• CLI 11 命令（全部支持 --json）与标准 MCP stdio 11 工具\n• 附 2 个真实 .zFont 示例、完整双语文档与 8 张真实界面截图",
+          "maintenance": "维护人：Z 系工具组",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-FontStudio-1.0.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-FontStudio/releases/download/v1.0.0/Z-FontStudio-1.0.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-FontStudio/releases/download/v1.0.0/Z-FontStudio-1.0.0-win64.zip"
+              ],
+              "sha256": "cf2b82f94abdd7b47be97f7862a5ac1be1d02acb3e4a87acc9d756f2fbc8e1e5",
+              "size": 39383006
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z-iconstudio",
+      "name": "Z-IconStudio",
+      "summary": "图标·图像·视频工作台：目录/文件直达浏览、PNG/JPG/BMP/GIF/TGA/TIFF 编辑、多尺寸 ICO 编译与图层提取、视频资源浏览与 PaintFE 精修 / Shotcut 剪辑 / MediaStudio 播放联动，19 命令 CLI 与 19 工具 MCP。",
+      "homepage": "https://github.com/PassByYou888/Z-IconStudio",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-28",
+          "notes": "Z-IconStudio v2.1.0 图标·图像·视频工作台与 Z 系工具体系集成。\n\n• 目录扫描扩展到 16 类扩展名：新增 MP4/M4V/MKV/MOV/AVI/WEBM/WMV 视频资源，视频卡显示 ▶ 占位并可播放/剪辑\n• PaintFE-LF 图片深度精修：宿主返回协议，自动另存 <stem>_paintfe_<时间戳>.png，取消不改原图\n• Z-Shotcut-LF 视频剪辑：独立桥接程序 ziconstudio-shotcut-bridge.exe（LingoFuse + Shotcut.Video.Host），导出 <stem>_shotcut_<时间戳>.mp4/.mlt\n• Z-MediaStudio 播放入口：--play=<绝对路径> 启动（需配套 3.1.x 带 --play 的版本）\n• 主界面两列 5 行 10 按钮；视频检查器禁用图像类按钮、启用 Shotcut 剪辑/MediaStudio 播放\n• CLI 19 命令（新增 integrations / paintfe-edit / shotcut-edit / play-video）与 MCP 19 工具（新增 4 个对应工具）\n• 冒烟 37/37 PASS，附 2 个真实 MP4 样例、10 张单窗口截图与 4 个 exe + 4 个 LingoFuse 运行时 DLL",
+          "maintenance": "维护人：Z 系工具组",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-IconStudio-2.1.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.1.0/Z-IconStudio-2.1.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.1.0/Z-IconStudio-2.1.0-win64.zip"
+              ],
+              "sha256": "be3af45c2b7fb5f3731434a6bccdeffc68d23ba71e4d46f14bbae9d1271ec907",
+              "size": 4580102
+            }
+          ]
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-12-28",
+          "notes": "Z-IconStudio v2.0.0 应用级图标与图像工作台。\r\n\r\n• 桌面工作台支持 --path=<目录> / --file=<文件> 启动参数，直接浏览真实目录图标与图片（最多 2000 文件，递归 8 层）\r\n• 新增纯 FCL 图像核心：读取 ICO/PNG/JPG/JPEG/BMP/GIF/TGA/TIFF，写出 ICO/PNG/JPG/BMP/TGA/TIFF；自研 ICO 多尺寸编码\r\n• 专业工作台：分组侧栏、真实缩略图网格、检查器、格式/搜索/收藏/排序、浅/深色双主题\r\n• 图像编辑器（缩放/裁剪/旋转/翻转/灰度/亮度对比度/撤销/另存/转 ICO）与多尺寸 ICO 编译器（16..256，fit/stretch/crop）\r\n• CLI 15 命令与 MCP 15 工具（iconstudio_*），冒烟 24/24 PASS，附 8 张单窗口截图与 31 个样例素材\r\n• Windows x64 便携包；仅 Windows 构建，SVG 仅元数据",
+          "maintenance": "维护人：Z 系工具组",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-IconStudio-2.0.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip"
+              ],
+              "sha256": "47437265f727b10bdde162270260274aa76aef0156d5adcb04030828c0dc63ec",
+              "size": 2852656
+            }
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": "Z-IconStudio v1.0.0 首个公开版本。\n\n• FPC/Lazarus LCL 图标与资源浏览器工作台（.lfm + .pas 成对），内置 20 图标，支持分类/格式/搜索/收藏/排序、详情预览与浅/深色双主题\n• CLI 7 命令与标准 MCP stdio 7 工具（iconstudio_*），全部输出 UTF-8 JSON\n• 附 4 张单窗口截图、3 个示例图标、完整文档、安装脚本与冒烟测试 13/13 PASS\n• Windows x64 便携包；跨平台与 Z-AgentHub 界面实接边界已在 verification 注明",
+          "maintenance": "维护人：Z 系工具组",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-IconStudio-1.0.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v1.0.0/Z-IconStudio-1.0.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v1.0.0/Z-IconStudio-1.0.0-win64.zip"
+              ],
+              "sha256": "ef1d030951184074a269c1aa5f91ce72aedf079e674332f7b8c9ecf3398af26c",
+              "size": 1715699
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z-snap",
+      "name": "Z-Snap",
+      "summary": "截图、标注、长图拼接与取色工具；Windows x64 便携版。",
+      "homepage": "https://github.com/PassByYou888/Z-Snap",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-20",
+          "notes": "长截图拼接改进了重复区域识别。\n\n• 标注工具支持撤销与重做\n• 新增纯客户区截图模式\n• 优化高 DPI 下的工具栏与标注坐标",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "ZSnap-2.0.0-win64-portable.zip",
+              "url": "https://github.com/PassByYou888/Z-Snap/releases/download/v2.0.0/ZSnap-2.0.0-win64-portable.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-Snap/releases/download/v2.0.0/ZSnap-2.0.0-win64-portable.zip"
+              ],
+              "sha256": "e0f58181a96d485d3e605f5edba46ea921c83d31feb3b88b7fd2d573197e03f4",
+              "size": 24084337
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z-updatecenter",
+      "name": "Z-UpdateCenter",
+      "summary": "Z 系工具体系统一更新中心：统一检查、SHA-256 校验下载、备份替换、一键回滚、CLI 与 MCP。",
+      "homepage": "https://github.com/PassByYou888/Z-UpdateCenter",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "notes": "Z 系工具体系统一更新中心 v1.0.0 首个公开版本。\n\n• 统一工具清单与详情：已安装 / 可用更新 / 未安装 / 仅本地登记\n• 安全更新管线：下载镜像回退、大小与 SHA-256 校验、ZIP 防穿越解压、备份替换与失败回滚\n• 启动时检查 / 定时检查 / 仅手动 + 自动安装 + 预览版开关\n• 浅色与深色主题，中英文 README 与完整产品文档\n• 自带 zupdate-cli.exe 与 zupdate-mcp.exe（8 个 MCP 工具）",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：v1.0.0 起\n回滚策略：更新前自动备份到 data\\backup，可从主界面或 CLI 一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-UpdateCenter-1.0.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-UpdateCenter/releases/download/v1.0.0/Z-UpdateCenter-1.0.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-UpdateCenter/releases/download/v1.0.0/Z-UpdateCenter-1.0.0-win64.zip"
+              ],
+              "sha256": "6f4000211803040cb2e36732101413613063a24baebd4ac283dfe7932e9191dc",
+              "size": 1876037
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zcaption",
+      "name": "zCaption Studio",
+      "summary": "本地图像描述与提示词反推工作台（Florence-2 / BLIP / OFA-CN）；Windows x64 便携版。",
+      "homepage": "https://github.com/PassByYou888/zCaption-LF",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-28",
+          "notes": "本地图像描述工作台 v0.2.0。\n\n• 内置 Florence-2 / BLIP / OFA-CN 多模型描述能力\n• 为 Z 系图像生成链补齐提示词反推与素材内容理解\n• Windows x64 便携版，可直接由 Z-UpdateCenter 安装与更新",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：0.2.x\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "ZCaption-Studio-0.2.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-Studio/releases/download/z-tools-1.0.0/ZCaption-Studio-0.2.0-win64.zip",
+              "mirrors": [],
+              "sha256": "8fe79599cc20544d41b89b0dd0e802d2945c8c1b4ad6db6b40ae8ade2b104d63",
+              "size": 50170031
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zfiletunnel",
+      "name": "zFileTunnel-LF",
+      "summary": "点对点文件与数据隧道，让分布在不同机器的 Z 系工具安全交换产物；Windows x64 便携版。",
+      "homepage": "https://github.com/PassByYou888/zFileTunnel-LF",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "4.0.0",
+          "date": "2026-12-28",
+          "notes": "zFileTunnel-LF v4.0.0 便携版。\n\n• 点对点文件与数据隧道\n• 支持 Z 系跨机工具链产物交换\n• Windows x64 便携版，可直接由 Z-UpdateCenter 安装与更新",
+          "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：4.x\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "zFileTunnel-LF_v4.0.0_windows-x64-portable.zip",
+              "url": "https://github.com/PassByYou888/zFileTunnel-LF/releases/download/v4.0.0/zFileTunnel-LF_v4.0.0_windows-x64-portable.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/zFileTunnel-LF/releases/download/v4.0.0/zFileTunnel-LF_v4.0.0_windows-x64-portable.zip"
+              ],
+              "sha256": "aa7ee00ee3524e0ae728bd9f7a2f4412a4be4d99e4e9cd08dc681f9dd32396c6",
+              "size": 8640168
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

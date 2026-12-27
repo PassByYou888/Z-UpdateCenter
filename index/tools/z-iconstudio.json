@@ -1,47 +1,66 @@
-﻿{
-    "id":  "z-iconstudio",
-    "name":  "Z-IconStudio",
-    "summary":  "应用级图标与图像工作台：目录/文件直达浏览、PNG/JPG/BMP/GIF/TGA/TIFF 查看与编辑、多尺寸 ICO 编译与图层提取，15 命令 CLI 与 15 工具 MCP。",
-    "homepage":  "https://github.com/PassByYou888/Z-IconStudio",
-    "channel":  "stable",
-    "releases":  [
-                     {
-                         "version":  "2.0.0",
-                         "date":  "2026-12-28",
-                         "notes":  "Z-IconStudio v2.0.0 应用级图标与图像工作台。\r\n\r\n• 桌面工作台支持 --path=\u003c目录\u003e / --file=\u003c文件\u003e 启动参数，直接浏览真实目录图标与图片（最多 2000 文件，递归 8 层）\r\n• 新增纯 FCL 图像核心：读取 ICO/PNG/JPG/JPEG/BMP/GIF/TGA/TIFF，写出 ICO/PNG/JPG/BMP/TGA/TIFF；自研 ICO 多尺寸编码\r\n• 专业工作台：分组侧栏、真实缩略图网格、检查器、格式/搜索/收藏/排序、浅/深色双主题\r\n• 图像编辑器（缩放/裁剪/旋转/翻转/灰度/亮度对比度/撤销/另存/转 ICO）与多尺寸 ICO 编译器（16..256，fit/stretch/crop）\r\n• CLI 15 命令与 MCP 15 工具（iconstudio_*），冒烟 24/24 PASS，附 8 张单窗口截图与 31 个样例素材\r\n• Windows x64 便携包；仅 Windows 构建，SVG 仅元数据",
-                         "maintenance":  "维护人：Z 系工具组",
-                         "artifacts":  [
-                                           {
-                                               "platform":  "windows-x64",
-                                               "kind":  "zip",
-                                               "file":  "Z-IconStudio-2.0.0-win64.zip",
-                                               "url":  "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip",
-                                               "mirrors":  [
-                                                               "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip"
-                                                           ],
-                                               "sha256":  "47437265f727b10bdde162270260274aa76aef0156d5adcb04030828c0dc63ec",
-                                               "size":  2852656
-                                           }
-                                       ]
-                     },
-                     {
-                         "version":  "1.0.0",
-                         "date":  "2026-12-28",
-                         "notes":  "Z-IconStudio v1.0.0 首个公开版本。\n\n• FPC/Lazarus LCL 图标与资源浏览器工作台（.lfm + .pas 成对），内置 20 图标，支持分类/格式/搜索/收藏/排序、详情预览与浅/深色双主题\n• CLI 7 命令与标准 MCP stdio 7 工具（iconstudio_*），全部输出 UTF-8 JSON\n• 附 4 张单窗口截图、3 个示例图标、完整文档、安装脚本与冒烟测试 13/13 PASS\n• Windows x64 便携包；跨平台与 Z-AgentHub 界面实接边界已在 verification 注明",
-                         "maintenance":  "维护人：Z 系工具组",
-                         "artifacts":  [
-                                           {
-                                               "platform":  "windows-x64",
-                                               "kind":  "zip",
-                                               "file":  "Z-IconStudio-1.0.0-win64.zip",
-                                               "url":  "https://github.com/PassByYou888/Z-IconStudio/releases/download/v1.0.0/Z-IconStudio-1.0.0-win64.zip",
-                                               "mirrors":  [
-                                                               "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v1.0.0/Z-IconStudio-1.0.0-win64.zip"
-                                                           ],
-                                               "sha256":  "ef1d030951184074a269c1aa5f91ce72aedf079e674332f7b8c9ecf3398af26c",
-                                               "size":  1715699
-                                           }
-                                       ]
-                     }
-                 ]
+{
+  "id": "z-iconstudio",
+  "name": "Z-IconStudio",
+  "summary": "图标·图像·视频工作台：目录/文件直达浏览、PNG/JPG/BMP/GIF/TGA/TIFF 编辑、多尺寸 ICO 编译与图层提取、视频资源浏览与 PaintFE 精修 / Shotcut 剪辑 / MediaStudio 播放联动，19 命令 CLI 与 19 工具 MCP。",
+  "homepage": "https://github.com/PassByYou888/Z-IconStudio",
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "2.1.0",
+      "date": "2026-12-28",
+      "notes": "Z-IconStudio v2.1.0 图标·图像·视频工作台与 Z 系工具体系集成。\n\n• 目录扫描扩展到 16 类扩展名：新增 MP4/M4V/MKV/MOV/AVI/WEBM/WMV 视频资源，视频卡显示 ▶ 占位并可播放/剪辑\n• PaintFE-LF 图片深度精修：宿主返回协议，自动另存 <stem>_paintfe_<时间戳>.png，取消不改原图\n• Z-Shotcut-LF 视频剪辑：独立桥接程序 ziconstudio-shotcut-bridge.exe（LingoFuse + Shotcut.Video.Host），导出 <stem>_shotcut_<时间戳>.mp4/.mlt\n• Z-MediaStudio 播放入口：--play=<绝对路径> 启动（需配套 3.1.x 带 --play 的版本）\n• 主界面两列 5 行 10 按钮；视频检查器禁用图像类按钮、启用 Shotcut 剪辑/MediaStudio 播放\n• CLI 19 命令（新增 integrations / paintfe-edit / shotcut-edit / play-video）与 MCP 19 工具（新增 4 个对应工具）\n• 冒烟 37/37 PASS，附 2 个真实 MP4 样例、10 张单窗口截图与 4 个 exe + 4 个 LingoFuse 运行时 DLL",
+      "maintenance": "维护人：Z 系工具组",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-IconStudio-2.1.0-win64.zip",
+          "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.1.0/Z-IconStudio-2.1.0-win64.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.1.0/Z-IconStudio-2.1.0-win64.zip"
+          ],
+          "sha256": "be3af45c2b7fb5f3731434a6bccdeffc68d23ba71e4d46f14bbae9d1271ec907",
+          "size": 4580102
+        }
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-12-28",
+      "notes": "Z-IconStudio v2.0.0 应用级图标与图像工作台。\r\n\r\n• 桌面工作台支持 --path=<目录> / --file=<文件> 启动参数，直接浏览真实目录图标与图片（最多 2000 文件，递归 8 层）\r\n• 新增纯 FCL 图像核心：读取 ICO/PNG/JPG/JPEG/BMP/GIF/TGA/TIFF，写出 ICO/PNG/JPG/BMP/TGA/TIFF；自研 ICO 多尺寸编码\r\n• 专业工作台：分组侧栏、真实缩略图网格、检查器、格式/搜索/收藏/排序、浅/深色双主题\r\n• 图像编辑器（缩放/裁剪/旋转/翻转/灰度/亮度对比度/撤销/另存/转 ICO）与多尺寸 ICO 编译器（16..256，fit/stretch/crop）\r\n• CLI 15 命令与 MCP 15 工具（iconstudio_*），冒烟 24/24 PASS，附 8 张单窗口截图与 31 个样例素材\r\n• Windows x64 便携包；仅 Windows 构建，SVG 仅元数据",
+      "maintenance": "维护人：Z 系工具组",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-IconStudio-2.0.0-win64.zip",
+          "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.0.0/Z-IconStudio-2.0.0-win64.zip"
+          ],
+          "sha256": "47437265f727b10bdde162270260274aa76aef0156d5adcb04030828c0dc63ec",
+          "size": 2852656
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-12-28",
+      "notes": "Z-IconStudio v1.0.0 首个公开版本。\n\n• FPC/Lazarus LCL 图标与资源浏览器工作台（.lfm + .pas 成对），内置 20 图标，支持分类/格式/搜索/收藏/排序、详情预览与浅/深色双主题\n• CLI 7 命令与标准 MCP stdio 7 工具（iconstudio_*），全部输出 UTF-8 JSON\n• 附 4 张单窗口截图、3 个示例图标、完整文档、安装脚本与冒烟测试 13/13 PASS\n• Windows x64 便携包；跨平台与 Z-AgentHub 界面实接边界已在 verification 注明",
+      "maintenance": "维护人：Z 系工具组",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-IconStudio-1.0.0-win64.zip",
+          "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v1.0.0/Z-IconStudio-1.0.0-win64.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v1.0.0/Z-IconStudio-1.0.0-win64.zip"
+          ],
+          "sha256": "ef1d030951184074a269c1aa5f91ce72aedf079e674332f7b8c9ecf3398af26c",
+          "size": 1715699
+        }
+      ]
+    }
+  ]
 }
