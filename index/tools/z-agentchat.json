@@ -1,0 +1,28 @@
+{
+  "id": "z-agentchat",
+  "name": "Z-AgentChat",
+  "summary": "Z 系多模型对话客户端：内置 MCP 工具网关、语音 Studio 联动与本地工作区；Windows x64 便携版。",
+  "homepage": "https://github.com/PassByYou888/Z-AgentChat",
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "3.4.2",
+      "date": "2026-12-27",
+      "notes": "Z-AgentChat 3.4.2：内置网关与语音工具链更新。\n\n• 默认配置内置可移植 ztts / zasr stdio MCP，自启即可提供 12 个语音工具（4 TTS + 8 ASR）\n• Z-AgentHub stdio MCP 支持 env:VAR、${VAR} 与 %VAR% 环境变量占位符展开\n• 主题与语音 Studio 统一为 Flux Workbench 靛蓝/冷雾配色\n• 重建 Windows 安装包与便携 ZIP",
+      "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "zagentchat-win64-v3.4.2-portable.zip",
+          "url": "https://github.com/PassByYou888/Z-AgentChat/releases/download/v3.4.2/zagentchat-win64-v3.4.2-portable.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/z-agentchat/releases/download/v3.4.2/zagentchat-win64-v3.4.2-portable.zip"
+          ],
+          "sha256": "0a47256951a510001730dca288e064670d0da6b08dc5d7c2a7be8dd5841499c0",
+          "size": 86984219
+        }
+      ]
+    }
+  ]
+}

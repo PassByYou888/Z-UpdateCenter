@@ -6,6 +6,25 @@
   "channel": "stable",
   "releases": [
     {
+      "version": "1.1.2",
+      "date": "2026-12-27",
+      "notes": "修复中文系统字体名在 CLI / MCP 与 .zFont 落盘文件名上的编码问题。\n\n• CLI 参数统一 UTF-8 解码，--font=微软雅黑 与旧版位置参数均可直接使用\n• 新增 ASCII 安全 .zFont 文件名：中文族名转为 U<hex4> 形式，规避 FPC Windows 非 ASCII 路径乱码\n• MCP stdio 改原始 UTF-8 读写，中文 font 名不再变成问号",
+      "maintenance": "维护人：Z 系工具组\n发布通道：stable\n支持窗口：当前大版本内可直接升级\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-FontBuilder-1.1.2-win64.zip",
+          "url": "https://github.com/PassByYou888/Z-FontBuilder/releases/download/v1.1.2/Z-FontBuilder-1.1.2-win64.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-FontBuilder/releases/download/v1.1.2/Z-FontBuilder-1.1.2-win64.zip"
+          ],
+          "sha256": "bb9ee358b1259143d4cec28327e59b6f041ba5bbea31ed2c339d73a85f663af1",
+          "size": 21063494
+        }
+      ]
+    },
+    {
       "version": "1.1.0",
       "date": "2026-11-30",
       "notes": "字体构建工具稳定版：字形子集化、批量构建与预览导出。\n\n• 支持多字体批量构建\n• 改进字库索引与命令行参数校验\n• 修复部分字体导出字重映射问题",
