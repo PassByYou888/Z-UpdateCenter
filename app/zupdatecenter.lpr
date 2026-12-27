@@ -9,6 +9,7 @@ uses
   Interfaces, Forms, SysUtils,
   Z.UpdateCenter.AppOptions, Z.UpdateCenter.Storage,
   Z.UpdateCenter.MainForm, Z.UpdateCenter.SettingsForm;
+{$R *.res}
 
 var
   Code: Integer;
@@ -19,7 +20,7 @@ begin
   if GOptionSmoke then
   begin
     RequireDerivedFormResource := True;
-    Application.Scaled := False;
+    Application.Scaled := True;
     Application.Title := 'Z-UpdateCenter';
     Application.Initialize;
     Application.CreateForm(TUpdateCenterMainForm, UpdateCenterMainForm);

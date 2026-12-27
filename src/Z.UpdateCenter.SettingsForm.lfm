@@ -7,6 +7,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
   Color = clBtnFace
   DoubleBuffered = True
   Font.Height = -13
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   ParentFont = False
   Position = poOwnerFormCenter
@@ -20,6 +21,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 30
     Caption = '更新策略与数据源'
     Font.Height = -20
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     Font.Style = [fsBold]
     ParentFont = False
@@ -32,6 +34,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 18
     Caption = '控制检查时机、自动安装与远程更新源；保存后立即生效并写入本机 settings.json。'
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
@@ -43,6 +46,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 20
     Caption = '自动检查与安装'
     Font.Height = -14
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     Font.Style = [fsBold]
     ParentFont = False
@@ -55,6 +59,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 18
     Caption = '运行方式'
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
@@ -79,6 +84,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 18
     Caption = '定时间隔（分钟）'
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
@@ -114,6 +120,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 20
     Caption = '远程更新源（按顺序回退，每行一个 JSON 索引地址）'
     Font.Height = -14
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     Font.Style = [fsBold]
     ParentFont = False
@@ -136,6 +143,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     AutoSize = False
     Caption = '依次尝试，第一个可用源即停止；默认包含 Gitee、GitHub 与 zpascal.net 三个镜像。离线时保留上一次成功索引的本地缓存。'
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
@@ -148,6 +156,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 20
     Caption = '数据与外观'
     Font.Height = -14
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     Font.Style = [fsBold]
     ParentFont = False
@@ -160,6 +169,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 18
     Caption = '数据目录'
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
@@ -171,6 +181,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 18
     Caption = '程序目录\data（便携模式）'
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
@@ -191,6 +202,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 18
     Caption = '网络超时（秒）'
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
@@ -210,6 +222,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     Height = 18
     Caption = '界面主题'
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
@@ -234,6 +247,7 @@ object UpdateCenterSettingsForm: TUpdateCenterSettingsForm
     AutoSize = False
     Caption = ''
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Microsoft YaHei UI'
     ParentFont = False
     Transparent = True
