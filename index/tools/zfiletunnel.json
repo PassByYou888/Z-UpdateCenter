@@ -1,0 +1,28 @@
+﻿{
+    "id":  "zfiletunnel",
+    "name":  "zFileTunnel-LF",
+    "summary":  "点对点文件与数据隧道，让分布在不同机器的 Z 系工具安全交换产物；Windows x64 便携版。",
+    "homepage":  "https://github.com/PassByYou888/zFileTunnel-LF",
+    "channel":  "stable",
+    "releases":  [
+                     {
+                         "version":  "4.0.0",
+                         "date":  "2026-12-28",
+                         "notes":  "zFileTunnel-LF v4.0.0 便携版。\n\n• 点对点文件与数据隧道\n• 支持 Z 系跨机工具链产物交换\n• Windows x64 便携版，可直接由 Z-UpdateCenter 安装与更新",
+                         "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：4.x\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+                         "artifacts":  [
+                                           {
+                                               "platform":  "windows-x64",
+                                               "kind":  "zip",
+                                               "file":  "zFileTunnel-LF_v4.0.0_windows-x64-portable.zip",
+                                               "url":  "https://github.com/PassByYou888/zFileTunnel-LF/releases/download/v4.0.0/zFileTunnel-LF_v4.0.0_windows-x64-portable.zip",
+                                               "mirrors":  [
+                                                               "https://gitee.com/passbyyou888/zFileTunnel-LF/releases/download/v4.0.0/zFileTunnel-LF_v4.0.0_windows-x64-portable.zip"
+                                                           ],
+                                               "sha256":  "aa7ee00ee3524e0ae728bd9f7a2f4412a4be4d99e4e9cd08dc681f9dd32396c6",
+                                               "size":  8640168
+                                           }
+                                       ]
+                     }
+                 ]
+}

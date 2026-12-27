@@ -1,0 +1,27 @@
+﻿{
+    "id":  "zcaption",
+    "name":  "zCaption Studio",
+    "summary":  "本地图像描述与提示词反推工作台（Florence-2 / BLIP / OFA-CN）；Windows x64 便携版。",
+    "homepage":  "https://github.com/PassByYou888/zCaption-LF",
+    "channel":  "stable",
+    "releases":  [
+                     {
+                         "version":  "0.2.0",
+                         "date":  "2026-12-28",
+                         "notes":  "本地图像描述工作台 v0.2.0。\n\n• 内置 Florence-2 / BLIP / OFA-CN 多模型描述能力\n• 为 Z 系图像生成链补齐提示词反推与素材内容理解\n• Windows x64 便携版，可直接由 Z-UpdateCenter 安装与更新",
+                         "maintenance":  "维护人：Z 系工具组\n发布通道：stable\n支持窗口：0.2.x\n回滚策略：更新前自动备份到 data\\backup，可从主界面一键回滚",
+                         "artifacts":  [
+                                           {
+                                               "platform":  "windows-x64",
+                                               "kind":  "zip",
+                                               "file":  "ZCaption-Studio-0.2.0-win64.zip",
+                                               "url":  "https://github.com/PassByYou888/Z-Studio/releases/download/z-tools-1.0.0/ZCaption-Studio-0.2.0-win64.zip",
+                                               "mirrors":  [
+                                                           ],
+                                               "sha256":  "8fe79599cc20544d41b89b0dd0e802d2945c8c1b4ad6db6b40ae8ade2b104d63",
+                                               "size":  50170031
+                                           }
+                                       ]
+                     }
+                 ]
+}
