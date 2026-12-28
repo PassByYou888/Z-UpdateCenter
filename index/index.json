@@ -275,12 +275,59 @@
       ]
     },
     {
+      "id": "z-localdocs",
+      "name": "Z-LocalDocs",
+      "summary": "Local document knowledge base for Windows: import folders, ask cited questions, desktop GUI + CLI + MCP stdio server sharing one local core.",
+      "homepage": "https://zpascal.net/project.html?id=z-localdocs",
+      "channel": "stable",
+      "releases": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-28",
+          "notes": "B0-B3: desktop UI (Lazarus/LCL, light/dark themes), CLI, MCP stdio server (5 tools), Z-AgentChat MCP integration, portable Windows x64 package with installer and Z-UpdateCenter registration.",
+          "maintenance": "Maintainer: Z series (PassByYou888). Channel: stable. Support window: Windows x64. Rollback: keep previous ZIP; Z-UpdateCenter backs up tools/z-localdocs before replacing.",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-LocalDocs-0.3.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-LocalDocs/releases/download/v0.3.0/Z-LocalDocs-0.3.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-LocalDocs/releases/download/v0.3.0/Z-LocalDocs-0.3.0-win64.zip"
+              ],
+              "sha256": "2b80025a37d3f1c3262a6fbbd6254735bb6e96fc2de0196b740d1da3c6e6f32c",
+              "size": 1606480
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "z-mcphub",
       "name": "Z-MCP Hub",
-      "summary": "Z 系 MCP 服务接入与调试中心：统一发现 ZToolBox/Z-AgentHub 的 MCP 服务、握手健康检查、工具清单与试调、配置预览/备份写入/回滚，Lazarus/LCL 工作台 + CLI + 自举 MCP 服务。",
+      "summary": "Z 系 MCP 运行呈现中心 + 接入调试中心：主界面为可长期挂屏的运行监视大屏（KPI/服务矩阵/健康环图/延迟趋势/事件流，LCL 宿主 + Z.DrawEngine 自绘，浅色 Flux Workbench/深色监控大屏，5 个操作按钮与全屏长跑）；设置内保留高级工作台（试调、配置预览/备份写入/回滚、导出），并提供 CLI 与自举 MCP 服务。",
       "homepage": "https://github.com/PassByYou888/Z-MCP-Hub",
       "channel": "stable",
       "releases": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-28",
+          "notes": "Z-MCP Hub v1.1.0：主界面升级为「运行呈现中心」（运行监视大屏）。\n• LCL 宿主窗体 + Z.DrawEngine 自绘混合路线：6 项 KPI、服务运行矩阵（延迟 sparkline）、健康分布环图、平均/最大延迟趋势（最多 24 轮）、选中服务详情、运行事件流\n• 操作面精简为 5 个按钮：开始监测 / 停止监测 / 设置 / 大屏 / 关闭；F5/F6/F8/F11/Esc/←→ 快捷键；全屏长跑\n• 浅色 Flux Workbench / 深色监控大屏；ui.ini、monitor/metrics.csv、monitor/events.log 持久化与启动回放\n• 旧三栏调试台保留为「设置 → 高级工作台」（工具清单、试调、接入、回滚、导出）\n• 验证：pmmake 三工程 build ok；UI 冒烟真实完成 2 轮巡检 11/11 正常、113 工具并输出 UI_SMOKE_OK；Z-AgentHub 端到端 10/10 PASS；DPI/文档/隐私门禁 0 违规\n• 新增 07 号运行呈现流程图与 4 张新单窗口截图；发布包 392 文件",
+          "maintenance": "维护人：Z 系工具组；通道：stable；回滚策略：Z-AgentHub 配置写入前自动备份，可 config rollback 还原",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-MCP-Hub-1.1.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-MCP-Hub/releases/download/v1.1.0/Z-MCP-Hub-1.1.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-MCP-Hub/releases/download/v1.1.0/Z-MCP-Hub-1.1.0-win64.zip"
+              ],
+              "sha256": "470375e334e68fe44b6cfbf9b61e353a7ad09598fc9bf94720f55a5518fd15f8",
+              "size": 39236626
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "date": "2026-12-28",
