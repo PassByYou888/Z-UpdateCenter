@@ -6,6 +6,25 @@
   "channel": "stable",
   "releases": [
     {
+      "version": "2.2.1",
+      "date": "2026-12-28",
+      "notes": "Z-IconStudio v2.2.1 响应式布局与交互修复。\n\n• 主窗体、图像编辑器、ICO 编译器新增显式 LayoutResponsive，缩放时实时重排，不再错位/重叠/截断/固定留白\n• 修复图像编辑器 FUndo 未初始化异常与 TBitmap 缓存导致旋转/翻转/灰度/裁剪/调色后画布不刷新（主窗体预览与 ICO 编译器预览同步修复）\n• 编辑器与 ICO 编译器支持 ESC 关闭，编辑器支持 Ctrl+Z 撤销\n• 全部场景按钮完成真实点击回归；冒烟 57/57 PASS；重拍 14 张 P0 单窗口截图\n• CLI/MCP 契约保持 22 命令 / 22 工具",
+      "maintenance": "维护人：Z 系工具组",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-IconStudio-2.2.1-win64.zip",
+          "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.2.1/Z-IconStudio-2.2.1-win64.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.2.1/Z-IconStudio-2.2.1-win64.zip"
+          ],
+          "sha256": "a5dcb1d557f25f26742e5d245237a299c4d3ffb8dd54053122cce440ab0def5b",
+          "size": 5182852
+        }
+      ]
+    },
+    {
       "version": "2.2.0",
       "date": "2026-12-28",
       "notes": "Z-IconStudio v2.2.0 图标编辑器 · 图标/图像/视频工作台：接入 zSD Studio（SD.Cpp Studio / stable-diffusion.cpp）本地 AI 生图。\n\n• 提示词强制单体居中、纯黑底 #000000、无文字/阴影/外发光/边框；默认模型 z-image-turbo、512×512、8 步、CFG 1.0\n• 生成后自动色键转透明（默认 edge 边缘连通保护内部暗色，容差 16、柔边 48、去黑边）；支持 256/128/64 定尺与保留黑底母版\n• 主界面新增「✨ AI 生成图标」模态对话框与「◧ 黑底转透明」按钮（两列 6 行 12 按钮）\n• 支持自动拉起 zSDStudio.exe --api-only 与模型目录探测；Windows 脱离启动不阻塞调用方管道\n• CLI 22 命令（新增 sd-status / sd-generate-icon / chroma-key）与 MCP 22 工具（新增 3 个对应工具）\n• 冒烟 57/57 PASS；真实 GPU（CUDA）端到端生图与 GUI 自动化验证通过；附 14 张单窗口截图与测试夹具",
