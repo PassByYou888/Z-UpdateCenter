@@ -1,10 +1,29 @@
 {
   "id": "z-iconstudio",
   "name": "Z-IconStudio",
-  "summary": "图标编辑器 · 图标/图像/视频工作台：zSD Studio 本地 AI 生图（纯黑底→透明）、黑底转透明、目录直达浏览、常用图像编辑、多尺寸 ICO 编译与图层提取，PaintFE 精修 / Shotcut 剪辑 / MediaStudio 播放联动，22 命令 CLI 与 22 工具 MCP。",
+  "summary": "图标编辑器 · 图标/图像/视频工作台：zSD Studio 本地 AI 生图（纯黑底→透明）、黑底转透明、纯算法快速分类 + 本地 LLM 精细分类兜底、目录直达浏览、常用图像编辑、多尺寸 ICO 编译与图层提取，PaintFE 精修 / Shotcut 剪辑 / MediaStudio 播放联动，23 命令 CLI 与 23 工具 MCP。",
   "homepage": "https://github.com/PassByYou888/Z-IconStudio",
   "channel": "stable",
   "releases": [
+    {
+      "version": "2.3.0",
+      "date": "2026-12-28",
+      "notes": "Z-IconStudio v2.3.0 纯算法快速分类 + 本地 LLM 精细分类兜底。\n\n• 新增可移植核心库 Z.Learn.IconClassify.pas：纯 Pascal、无外部算法库依赖；19 维视觉特征 + 规则/最近原型分类（kNN 一致性校验、灰区 NeedLLM 标记）\n• 输出 ui_glyph / color_tile / banner / photo 角色与 line_art / flat_color / gradient_or_rich / glyph_multicolor / photo_banner / flat_banner / light_photo / dark_photo 等风格、置信度与主色\n• 新增服务层 Z.IconStudio.Classify.pas：分类缓存（绝对路径 + 大小 + 修改时间指纹）、目录批量、单文件/目录 JSON\n• 接入 Z-AgentHub 视觉 LLM 兜底（默认 http://127.0.0.1:19100/v1/chat/completions，模型 local/qwen3-vl-4b-instruct）；失败保留算法结果并返回 aiError\n• CLI 新增 classify、MCP 新增 iconstudio_classify（23 命令 / 23 工具）；GUI 新增「▦ 智能分类」与「✨ AI 精分」按钮，卡片第三行与检查器显示分类结果\n• 跨平台双编译器（Windows FPC 3.2.2 / Windows Delphi 37.0 / Linux FPC 3.2.2 x86_64）真实编译通过；冒烟 64/64 PASS；新增 4 张分类截图（共 20 张）",
+      "maintenance": "维护人：Z 系工具组",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-IconStudio-2.3.0-win64.zip",
+          "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.3.0/Z-IconStudio-2.3.0-win64.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.3.0/Z-IconStudio-2.3.0-win64.zip"
+          ],
+          "sha256": "8c55968a8abd407583984e316f738471adbb00a6925e5119f399ac8f7e090be6",
+          "size": 6172827
+        }
+      ]
+    },
     {
       "version": "2.2.3",
       "date": "2026-12-28",
