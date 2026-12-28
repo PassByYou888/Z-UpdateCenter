@@ -1,10 +1,29 @@
 {
   "id": "z-picedit",
   "name": "Z-PicEditor",
-  "summary": "基于 miniPaint 改造的日常图片编辑器：品牌化快捷栏、Host Bridge 完成/返回协议、Pascal/Lazarus 宿主单元、本地启动器与 MCP 服务；适合作为 Z 系应用内置图片编辑器。",
+  "summary": "基于 miniPaint 改造的日常图片编辑器：交互式专业 GUI 宿主返回闭环、Host Bridge、Pascal/Lazarus 宿主单元、本地启动器与 MCP 服务；ImageEditorPool 提供 Z-PicEditor / PaintFE-LF / LazPaint 三个可选项。",
   "homepage": "https://github.com/PassByYou888/Z-PicEditor",
   "channel": "stable",
   "releases": [
+    {
+      "version": "0.2.1",
+      "date": "2026-12-28",
+      "notes": "Z-PicEditor v0.2.1：三个可选图片编辑器全部改为交互式专业 GUI 返回闭环\n• Z-PicEditor 宿主窗口顶栏固定「完成并返回 / 取消并返回」，完成后写回图片并自动关闭编辑窗口，取消不产出文件\n• Host Bridge 以独立 Chromium app 窗口（1440×900、无地址栏）打开编辑器；返回后自动关闭\n• ImageEditorPool 的 z-picedit（默认）、PaintFE-LF、LazPaint 全部统一「弹出专业 GUI → 用户真实编辑 → 点编辑器按钮完成/取消 → 返回宿主」\n• PaintFE-LF 与 LazPaint 新增「取消并返回」；PaintFE-LF 修复实时笔迹导出丢失\n• 真实画笔绘制 + 按钮点击 + 像素差异端到端通过：PaintFE-LF changed=2378px、LazPaint changed=2062px，取消均无输出文件\n• 新增 08/09 单窗口截图与 ImageEditorPool 补丁/说明归档",
+      "maintenance": "维护人：Z 系工具组；通道：stable；回滚策略：便携 ZIP 解压覆盖；Host Bridge 优先使用 Chromium app 窗口承载编辑器，MCP 依赖 Pillow",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-PicEditor-0.2.1-portable.zip",
+          "url": "https://github.com/PassByYou888/Z-PicEditor/releases/download/v0.2.1/Z-PicEditor-0.2.1-portable.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-PicEditor/releases/download/v0.2.1/Z-PicEditor-0.2.1-portable.zip"
+          ],
+          "sha256": "5a335fd80110a26f407b31e1722d281f8b9fb7885826cbe30228bd2237650f1a",
+          "size": 18236198
+        }
+      ]
+    },
     {
       "version": "0.2.0",
       "date": "2026-12-28",
