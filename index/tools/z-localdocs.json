@@ -1,0 +1,28 @@
+{
+  "id": "z-localdocs",
+  "name": "Z-LocalDocs",
+  "summary": "Local document knowledge base for Windows: import folders, ask cited questions, desktop GUI + CLI + MCP stdio server sharing one local core.",
+  "homepage": "https://zpascal.net/project.html?id=z-localdocs",
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "0.3.0",
+      "date": "2026-12-28",
+      "notes": "B0-B3: desktop UI (Lazarus/LCL, light/dark themes), CLI, MCP stdio server (5 tools), Z-AgentChat MCP integration, portable Windows x64 package with installer and Z-UpdateCenter registration.",
+      "maintenance": "Maintainer: Z series (PassByYou888). Channel: stable. Support window: Windows x64. Rollback: keep previous ZIP; Z-UpdateCenter backs up tools/z-localdocs before replacing.",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-LocalDocs-0.3.0-win64.zip",
+          "url": "https://github.com/PassByYou888/Z-LocalDocs/releases/download/v0.3.0/Z-LocalDocs-0.3.0-win64.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-LocalDocs/releases/download/v0.3.0/Z-LocalDocs-0.3.0-win64.zip"
+          ],
+          "sha256": "2b80025a37d3f1c3262a6fbbd6254735bb6e96fc2de0196b740d1da3c6e6f32c",
+          "size": 1606480
+        }
+      ]
+    }
+  ]
+}
