@@ -1,0 +1,28 @@
+{
+  "id": "paintfe-lf",
+  "name": "PaintFE-LF",
+  "summary": "基于开源 PaintFE v1.5.11 源码级改造的图片编辑器：既可直接独立运行（paintfe-lf 启动器、原生 GUI、Ctrl+S 保存/另存），也可作为宿主 APP 内置编辑器通过完成并返回与 --return-output/--return-meta 调用；附 Pascal 宿主单元、Lazarus Demo、LingoFuse 无头服务。",
+  "homepage": "https://github.com/PassByYou888/PaintFE-LF",
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "0.2.1",
+      "date": "2026-12-28",
+      "notes": "PaintFE-LF v0.2.1：双形态独立图片编辑器（独立运行 + 宿主 API）\n• 新增根目录启动器 paintfe-lf 与 Linux x86_64 原生便携包：可脱离宿主直接打开图片、编辑并保存\n• 独立模式 Ctrl+S 保存、Ctrl+Shift+S 另存；宿主模式保留「完成并返回」、Ctrl+Enter、--return-output/--return-meta、Pascal 宿主单元与 ImageEditorPool 选项\n• 验证（Linux x86_64 真实运行）：独立模式打开 sample.png → 真实鼠标拖动画笔 → Ctrl+S 保存成功，像素变化 2,195；宿主模式返回 status=ok，960×640，像素变化 1,983\n• 便携包 PaintFE-LF-0.2.1-linux-x86_64.tar.gz 20,723,098 B，GitHub/Gitee Release 与 zpascal.net 项目已同步",
+      "maintenance": "维护人：Z 系工具组；通道：stable；回滚策略：解压覆盖；Linux 便携包内含 PaintFE 可执行文件，独立模式与宿主模式共用同一 GUI",
+      "artifacts": [
+        {
+          "platform": "linux-x64",
+          "kind": "tar.gz",
+          "file": "PaintFE-LF-0.2.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/PassByYou888/PaintFE-LF/releases/download/v0.2.1/PaintFE-LF-0.2.1-linux-x86_64.tar.gz",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/PaintFE-LF/releases/download/v0.2.1/PaintFE-LF-0.2.1-linux-x86_64.tar.gz"
+          ],
+          "sha256": "cda395fe0a52ddf53afe32e4d3b286598b06e2c74ddb679a250767521d98b106",
+          "size": 20723098
+        }
+      ]
+    }
+  ]
+}

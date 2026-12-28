@@ -1,10 +1,29 @@
 {
   "id": "z-picedit",
   "name": "Z-PicEditor",
-  "summary": "基于 miniPaint 改造的日常图片编辑器：交互式专业 GUI 宿主返回闭环、Host Bridge、Pascal/Lazarus 宿主单元、本地启动器与 MCP 服务；ImageEditorPool 提供 Z-PicEditor / PaintFE-LF / LazPaint 三个可选项。",
+  "summary": "基于 miniPaint 改造的日常图片编辑器：既可直接独立运行（z-piceditor 启动器、Chromium app 窗口、完成并保存/Ctrl+S），也可被宿主/API 调用（完成并返回、--return-output/--return-meta、Host Bridge、Pascal 宿主单元、MCP）；ImageEditorPool 多编辑器可选。",
   "homepage": "https://github.com/PassByYou888/Z-PicEditor",
   "channel": "stable",
   "releases": [
+    {
+      "version": "0.2.2",
+      "date": "2026-12-28",
+      "notes": "Z-PicEditor v0.2.2：双形态独立图片编辑器（独立运行 + 宿主 API）\n• 新增根目录启动器 z-piceditor / z-piceditor.cmd：直接打开图片，默认使用 Chromium/Chrome/Edge 应用窗口（1440×900），找不到时回退默认浏览器\n• 独立模式工具栏按钮改为「完成并保存」，新增 Ctrl+S 保存（修复捕获阶段被 miniPaint 快捷键拦截）\n• 宿主/API 模式保持兼容：完成并返回、--return-output/--return-meta、iframe/WebView、页面 API、MCP\n• 验证：Web E2E、Host Bridge E2E、Pascal Host E2E 全通过；独立模式真实点击保存 190,066 B PNG、真实 Ctrl+S 下载通过；Chromium app 窗口实跑\n• 便携包 Z-PicEditor-0.2.2-portable.zip 17,745,246 B，GitHub/Gitee Release 与 zpascal.net 项目已同步",
+      "maintenance": "维护人：Z 系工具组；通道：stable；回滚策略：便携 ZIP 解压覆盖；独立模式优先 Chromium app 窗口，MCP 依赖 Pillow",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-PicEditor-0.2.2-portable.zip",
+          "url": "https://github.com/PassByYou888/Z-PicEditor/releases/download/v0.2.2/Z-PicEditor-0.2.2-portable.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-PicEditor/releases/download/v0.2.2/Z-PicEditor-0.2.2-portable.zip"
+          ],
+          "sha256": "aab62d382b33bfc612a20a148ed5aa8771232cdf388400fef7ee1f51a269b546",
+          "size": 17745246
+        }
+      ]
+    },
     {
       "version": "0.2.1",
       "date": "2026-12-28",
