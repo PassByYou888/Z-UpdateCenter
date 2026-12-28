@@ -189,10 +189,29 @@
     {
       "id": "z-fontstudio",
       "name": "Z-FontStudio",
-      "summary": "纯 FPC/Lazarus 字体工作台：把系统字体构建成 Z 光栅引擎 .zFont（锐利美化 + CORE 字符集），提供 LCL 桌面 UI、CLI 与 11 工具 MCP。",
+      "summary": "纯 FPC/Lazarus 字体工作台：把系统字体构建成 Z 光栅引擎 .zFont（锐利美化 + 中文简繁/纯英文/全部字体三种字符集 + 独立 Emoji 开关），提供后台多进程 LCL 桌面 UI、CLI 与 11 工具 MCP。",
       "homepage": "https://github.com/PassByYou888/Z-FontStudio",
       "channel": "stable",
       "releases": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-29",
+          "notes": "Z-FontStudio v1.2.0 字符集模式与 Emoji 开关版本。\n\n• 新增三种字符集模式：chinese 中文简体+繁体（默认，含中英文与符号）、english 纯英文（95 个 ASCII）、all 全部字体（中/英/日/梵文/韩文等全部有效 BMP 文字）；旧别名 core/ascii/full 兼容\n• Emoji 改为独立开关（--emoji=0/1 与 UI「包含 Emoji（BMP 符号区）」）：中文/全部默认开，纯英文/GBK/示例默认关，可手动覆盖\n• 9 套内置预设（新增 english-sharp-28、all-sharp-28、core-noemoji-32），预设 JSON 增加 emoji 字段并兼容旧数据\n• 工作台字符集下拉、Emoji 开关、随模式切换的实时预览；禁用态开关仍清晰显示开启态\n• 实测：纯英文 95 字形 12.9 KB/147 ms；中文简繁无 Emoji 21357 有效字形 6.34 MB/66.4 s；全部 BMP 51249 有效字形 2.03 MB/80.8 s\n• 文档与 13 张真实截图更新（含纯英文/中文无 Emoji/中文含 Emoji 实拍）",
+          "maintenance": "维护人：Z 系工具组",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-FontStudio-1.2.0-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-FontStudio/releases/download/v1.2.0/Z-FontStudio-1.2.0-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-FontStudio/releases/download/v1.2.0/Z-FontStudio-1.2.0-win64.zip"
+              ],
+              "sha256": "4567e95a29384d03a94a8948ee50ef14e011cd0a61173ec7e27e08f5261c0b6b",
+              "size": 39857761
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-28",
