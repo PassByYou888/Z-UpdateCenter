@@ -1,0 +1,28 @@
+{
+  "id": "z-picedit",
+  "name": "Z-PicEditor",
+  "summary": "基于 miniPaint 改造的日常图片编辑器：品牌化快捷栏、完成并返回宿主桥接、本地启动器与 MCP 无界面编辑服务；适合作为 Z 系应用内置图片编辑器。",
+  "homepage": "https://github.com/PassByYou888/Z-PicEditor",
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-28",
+      "notes": "Z-PicEditor v0.1.0 首个正式版本：基于 miniPaint 5.0.1（MIT）改造的日常图片编辑器（Web/Python 跨平台工具包，可在 Windows/Linux/macOS 本地运行）。\n• 品牌化快捷栏：打开图片、调整大小、左转/右转、水平/垂直翻转、色阶、自然饱和度\n• 完成并导出 PNG/JPG/WEBP；宿主 iframe 嵌入时通过 postMessage 回传编辑结果\n• 保留 miniPaint 完整编辑能力：图层、选区、裁剪、滤镜、历史记录\n• 本地 Python 启动器 + MCP stdio 服务（info/edit/batch/presets）\n• Playwright/Chromium 浏览器 E2E、MCP E2E、Z-AgentHub 真实端到端 6/6 通过",
+      "maintenance": "维护人：Z 系工具组；通道：stable；回滚策略：便携 ZIP 解压覆盖；Web 前端可用 --open 指定图片，MCP 依赖 Pillow",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-PicEditor-0.1.0-portable.zip",
+          "url": "https://github.com/PassByYou888/Z-PicEditor/releases/download/v0.1.0/Z-PicEditor-0.1.0-portable.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-PicEditor/releases/download/v0.1.0/Z-PicEditor-0.1.0-portable.zip"
+          ],
+          "sha256": "674d284e97757a80667ebab8c26eadfd7867e2ad720fdf3c45fe7eff27936574",
+          "size": 16891691
+        }
+      ]
+    }
+  ]
+}
