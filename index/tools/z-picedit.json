@@ -1,10 +1,29 @@
 {
   "id": "z-picedit",
   "name": "Z-PicEditor",
-  "summary": "基于 miniPaint 改造的日常图片编辑器：品牌化快捷栏、完成并返回宿主桥接、本地启动器与 MCP 无界面编辑服务；适合作为 Z 系应用内置图片编辑器。",
+  "summary": "基于 miniPaint 改造的日常图片编辑器：品牌化快捷栏、Host Bridge 完成/返回协议、Pascal/Lazarus 宿主单元、本地启动器与 MCP 服务；适合作为 Z 系应用内置图片编辑器。",
   "homepage": "https://github.com/PassByYou888/Z-PicEditor",
   "channel": "stable",
   "releases": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-28",
+      "notes": "Z-PicEditor v0.2.0：Host Bridge + Pascal/Lazarus 宿主集成\n• 新增 Host Bridge（host/z-picedit-host + scripts/z_picedit_host.py + z-picedit-host.html），统一 --return-output/--return-meta 协议\n• 完成并返回写出图片与 status=ok；取消并返回写 status=cancelled 且不产生输出文件\n• 新增 pascal/ZPicEditorHost.pas 宿主单元；ImageEditorPool 登记 z-picedit 为默认 iekWeb 候选\n• Lazarus LCL 宿主实机端到端验证：调整大小 480 + 水平翻转 + 完成返回 + 宿主刷新预览\n• 新增 tests/test_host_bridge.py、tests/test_pascal_host_e2e.py、docs/host-integration.md 与 4 张宿主集成截图（04–07）",
+      "maintenance": "维护人：Z 系工具组；通道：stable；回滚策略：便携 ZIP 解压覆盖；Host Bridge 使用系统浏览器承载编辑器，MCP 依赖 Pillow",
+      "artifacts": [
+        {
+          "platform": "windows-x64",
+          "kind": "zip",
+          "file": "Z-PicEditor-0.2.0-portable.zip",
+          "url": "https://github.com/PassByYou888/Z-PicEditor/releases/download/v0.2.0/Z-PicEditor-0.2.0-portable.zip",
+          "mirrors": [
+            "https://gitee.com/passbyyou888/Z-PicEditor/releases/download/v0.2.0/Z-PicEditor-0.2.0-portable.zip"
+          ],
+          "sha256": "2032c8ea35586674c1ba5a5105ad2b7c8614313864a98b8e69f9cad415d2f784",
+          "size": 17474619
+        }
+      ]
+    },
     {
       "version": "0.1.0",
       "date": "2026-12-28",
