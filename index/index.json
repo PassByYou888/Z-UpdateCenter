@@ -235,6 +235,25 @@
       "channel": "stable",
       "releases": [
         {
+          "version": "1.0.1",
+          "date": "2026-12-28",
+          "notes": "Z-MCP Hub v1.0.1：文档与 UI 合规补充发布（功能与 1.0.0 一致）。\n• 新增 6 张中文流程图/架构图（定位对照、三入口架构、巡检排障流程、安全接入流程、数据来源与存储、入口怎么选）与 docs/USER_GUIDE.md 大白话使用指南\n• README / README_en 重写：讲清与 Z-AgentHub 分工、人类可读的使用流程、图示与截图\n• UI 合规修复：5 个 9pt 以下控件提到 9pt；浅色主题次要文字 #728199→#526078（对比度 ≥5.56:1 AA）；UI 设计复核 89/100 PASS\n• 重打发布包（373 文件）、重截 4 张单窗口截图、自测与 Z-AgentHub 端到端 10/10 PASS",
+          "maintenance": "",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-MCP-Hub-1.0.1-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-MCP-Hub/releases/download/v1.0.1/Z-MCP-Hub-1.0.1-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-MCP-Hub/releases/download/v1.0.1/Z-MCP-Hub-1.0.1-win64.zip"
+              ],
+              "sha256": "a3d0c3cc4ec38c8904c7d84618d863ee57bcdcafa5910ff322825d1289c96660",
+              "size": 17721747
+            }
+          ]
+        },
+        {
           "version": "1.0.0",
           "date": "2026-12-28",
           "notes": "Z-MCP Hub v1.0.0 首个正式版本：Z 系 MCP 服务接入与调试中心（Lazarus/LCL 桌面工作台 + CLI + 自举 MCP 服务）。\n• 统一发现 ZToolBox installed.json、Z-AgentHub sources.mcp_servers 与手工登记；参考环境实测发现 11 个 MCP 服务\n• 健康检查 initialize + tools/list：实测 11 ok / 0 failed，记录耗时、服务端版本、协议与工具数\n• 工具清单与试调（tools / call）；UI 选工具填 JSON 参数直接调用\n• Z-AgentHub 配置接入：preview → apply --confirm（自动备份到 data\\backups）→ rollback（可一键还原）\n• 自举 MCP 服务 zmcphub-mcp.exe：11 个 mcphub_* 工具 + 3 个提示模板（protocol 2025-06-18）\n• 桌面工作台：浅色/深色主题、zShell 子进程不阻塞 UI、路径脱敏、高 DPI 感知\n• 真实 Z-AgentHub 端到端测试 10/10 PASS（临时配置副本，不改真实配置）；附 4 张单窗口截图与完整文档",
