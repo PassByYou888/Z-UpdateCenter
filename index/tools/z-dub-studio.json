@@ -1,0 +1,28 @@
+﻿{
+    "id":  "z-dub-studio",
+    "name":  "Z-Dub Studio",
+    "summary":  "Local video translation and dubbing workbench for Windows: ASR, en/zh translation, TTS dubbing, subtitles and MP4 export stay on your own machine.",
+    "homepage":  "https://zpascal.net/project.html?id=z-dub-studio",
+    "channel":  "stable",
+    "releases":  [
+                     {
+                         "version":  "0.3.0",
+                         "date":  "2026-12-28",
+                         "notes":  "A3: desktop UI, CLI, MCP stdio server (5 tools), portable Windows x64 package with installer and Z-UpdateCenter registration.",
+                         "maintenance":  "Maintainer: Z series (PassByYou888). Channel: stable. Support window: Windows x64. Rollback: keep previous ZIP; Z-UpdateCenter backs up tools/z-dub-studio before replacing.",
+                         "artifacts":  [
+                                           {
+                                               "platform":  "windows-x64",
+                                               "kind":  "zip",
+                                               "file":  "Z-Dub-Studio-0.3.0-win64.zip",
+                                               "url":  "https://github.com/PassByYou888/Z-Dub-Studio/releases/download/v0.3.0/Z-Dub-Studio-0.3.0-win64.zip",
+                                               "mirrors":  [
+                                                               "https://gitee.com/passbyyou888/Z-Dub-Studio/releases/download/v0.3.0/Z-Dub-Studio-0.3.0-win64.zip"
+                                                           ],
+                                               "sha256":  "a4b24a00fff14602ca8642f3a42725157d730a1142138e6c934de5290ae50012",
+                                               "size":  1423818
+                                           }
+                                       ]
+                     }
+                 ]
+}
