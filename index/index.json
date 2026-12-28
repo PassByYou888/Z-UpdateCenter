@@ -159,6 +159,25 @@
       "channel": "stable",
       "releases": [
         {
+          "version": "2.2.2",
+          "date": "2026-12-28",
+          "notes": "Z-IconStudio v2.2.2 独立格式转换对话框与批量转换。\n\n• 主界面「⇄ 格式转换…」改为独立模态对话框（1040×760 bsDialog 居中），方向明确：转出另存副本 / 转入工作台输入格式 PNG、ICO\n• 支持复选批量源文件、添加文件/添加目录、全选/全不选、实时计数；转出 PNG/JPG/BMP/TGA/TIFF/ICO，JPG 质量 70/82/92 可选；可浏览输出目录\n• 同名输出自动追加 _converted 防覆盖；ICO 目标编译 16–256 七层；逐条结果日志与成功/失败统计；完成后主界面自动刷新并定位输出\n• 修复 Win32 下 TCheckListBox 项高不一致导致点击命中行漂移；修复提示截断、深色聚焦单选文字变黑、状态栏未刷新等问题\n• 实机逐按钮点击与批量转换验收；冒烟 59/59 PASS；重拍 16 张 P0 单窗口截图；CLI/MCP 契约保持 22 命令 / 22 工具",
+          "maintenance": "维护人：Z 系工具组",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-IconStudio-2.2.2-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.2.2/Z-IconStudio-2.2.2-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.2.2/Z-IconStudio-2.2.2-win64.zip"
+              ],
+              "sha256": "7bc960b21ac4dffc5196434b5bd8431c88cc285488474af1b22705e43f9bf91c",
+              "size": 5334217
+            }
+          ]
+        },
+        {
           "version": "2.2.1",
           "date": "2026-12-28",
           "notes": "Z-IconStudio v2.2.1 响应式布局与交互修复。\n\n• 主窗体、图像编辑器、ICO 编译器新增显式 LayoutResponsive，缩放时实时重排，不再错位/重叠/截断/固定留白\n• 修复图像编辑器 FUndo 未初始化异常与 TBitmap 缓存导致旋转/翻转/灰度/裁剪/调色后画布不刷新（主窗体预览与 ICO 编译器预览同步修复）\n• 编辑器与 ICO 编译器支持 ESC 关闭，编辑器支持 Ctrl+Z 撤销\n• 全部场景按钮完成真实点击回归；冒烟 57/57 PASS；重拍 14 张 P0 单窗口截图\n• CLI/MCP 契约保持 22 命令 / 22 工具",
