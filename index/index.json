@@ -159,6 +159,25 @@
       "channel": "stable",
       "releases": [
         {
+          "version": "2.2.3",
+          "date": "2026-12-28",
+          "notes": "Z-IconStudio v2.2.3 资源列表卡片缩略图自适应修复。\n\n• 修复切换缩略图档位（96 → 128 → 64 → 96 px）时 FThumbs 旧尺寸缓存未失效导致图标越出卡片预览框、压到卡片边缘的问题\n• BtnCycleSizeClick 切换档位后先释放并重建缩略图缓存，再重排网格\n• GridAssetsDrawCell 增加防御性等比缩放：缩略图任一边大于预览框时按 Min(Box/W, Box/H) 居中 StretchDraw，任何来源/DPI 均不溢出卡片\n• 实机真实点击三档循环并逐档截图验证无越界、无残影；冒烟 61/61 PASS；重拍 16 张 P0 单窗口截图\n• CLI/MCP 契约保持 22 命令 / 22 工具",
+          "maintenance": "维护人：Z 系工具组",
+          "artifacts": [
+            {
+              "platform": "windows-x64",
+              "kind": "zip",
+              "file": "Z-IconStudio-2.2.3-win64.zip",
+              "url": "https://github.com/PassByYou888/Z-IconStudio/releases/download/v2.2.3/Z-IconStudio-2.2.3-win64.zip",
+              "mirrors": [
+                "https://gitee.com/passbyyou888/Z-IconStudio/releases/download/v2.2.3/Z-IconStudio-2.2.3-win64.zip"
+              ],
+              "sha256": "e6af6b3b45bb1e8973d7fca2bfd56ca521d643fd3c34d2f0d8d6e6017da7f20a",
+              "size": 5336968
+            }
+          ]
+        },
+        {
           "version": "2.2.2",
           "date": "2026-12-28",
           "notes": "Z-IconStudio v2.2.2 独立格式转换对话框与批量转换。\n\n• 主界面「⇄ 格式转换…」改为独立模态对话框（1040×760 bsDialog 居中），方向明确：转出另存副本 / 转入工作台输入格式 PNG、ICO\n• 支持复选批量源文件、添加文件/添加目录、全选/全不选、实时计数；转出 PNG/JPG/BMP/TGA/TIFF/ICO，JPG 质量 70/82/92 可选；可浏览输出目录\n• 同名输出自动追加 _converted 防覆盖；ICO 目标编译 16–256 七层；逐条结果日志与成功/失败统计；完成后主界面自动刷新并定位输出\n• 修复 Win32 下 TCheckListBox 项高不一致导致点击命中行漂移；修复提示截断、深色聚焦单选文字变黑、状态栏未刷新等问题\n• 实机逐按钮点击与批量转换验收；冒烟 59/59 PASS；重拍 16 张 P0 单窗口截图；CLI/MCP 契约保持 22 命令 / 22 工具",
